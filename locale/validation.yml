@@ -11,6 +11,7 @@ validation:
   alpha: 'Le :attribute ne doit contenir que des lettres.'
   alpha_dash: 'Le :attribute ne doit contenir que des lettres, des chiffres, des tirets et des tirets bas.'
   alpha_num: 'Le :attribute ne doit contenir que des lettres et des chiffres.'
+  animated_webp: 'Les images WebP animées ne sont pas prises en charge. Utilisez plutôt un GIF ou une image fixe.'
   array: 'Le :attribute doit être un tableau.'
   ascii: 'Le :attribute ne doit contenir que des caractères alphanumériques et des symboles à un seul octet.'
   attributes:

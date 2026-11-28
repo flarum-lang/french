@@ -37,6 +37,7 @@ flarum-audit:
         access_token: 'Jeton d''accès'
         api_key: 'Clé API'
         cli: 'Ligne de commande'
+        mcp: MCP
         session: 'Session en ligne'
         unknown: 'Client inconnu'
       controls:
