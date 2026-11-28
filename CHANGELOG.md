@@ -14,7 +14,12 @@ CHANGELOG
 
 * [`clarkwinkelmann/flarum-ext-popular-discussion-badge`](https://github.com/clarkwinkelmann/flarum-ext-popular-discussion-badge) (100% complete)
 * [`clarkwinkelmann/flarum-ext-who-read`](https://github.com/clarkwinkelmann/flarum-ext-who-read) (100% complete)
+* [`datlechin/flarum-passkey`](https://github.com/datlechin/flarum-passkey) (4% complete)
 * [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (100% complete)
+* [`huseyinfiliz/leaderboard`](https://github.com/huseyinfiliz/leaderboard) (1% complete)
+* [`huseyinfiliz/rewind`](https://github.com/huseyinfiliz/rewind) (0% complete)
+* [`ramon/backup`](https://github.com/ram0ng1/backup) (1% complete)
+* [`ramon/chat`](https://github.com/ram0ng1/chat) (0% complete)
 
 
 **Updated translations for extensions**:
