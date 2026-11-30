@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+5.0.22 (XXXX-XX-XX)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (1 changed, 100% complete)
+
+
+All changes: [5.0.21...5.0.22](https://github.com/flarum-lang/french/compare/5.0.21...5.0.22).
+
+
 5.0.21 (2026-11-30)
 -------------------
 
