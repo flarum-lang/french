@@ -16,6 +16,8 @@ ernestdefoe-skylight:
     more:
       auto_solid: 'Utiliser des panneaux opaques sur les téléphones à faible mémoire'
       auto_solid_help: 'Les téléphones disposant de moins de 4 Go de mémoire, ou avec l''économiseur de données activé, utilisent des panneaux opaques. Les membres peuvent toujours choisir l’option « Verre ».'
+      card_excerpts: 'Extraits sur les cartes'
+      card_excerpts_help: 'Les cartes affichent les premières lignes du message d''ouverture sous le titre.'
       multi_tag: 'Une seule couleur pour plusieurs étiquettes'
       multi_tag_help: 'Une discussion dont les étiquettes ont des couleurs différentes utilise cette couleur plutôt que celle de sa première étiquette.'
       tag_accent: 'Les étiquettes colorent la page'
@@ -136,9 +138,11 @@ ernestdefoe-skylight:
       density: Densité
       glass: Surfaces
       motion: Mouvement
+      night: 'Teinte nocturne'
       readability: Lisibilité
       shape: Forme
       share: 'Codes de partage'
+      tags: 'Étiquettes dans la liste'
       text: Texte
       typeface: Police
       view: 'Liste de discussions'
