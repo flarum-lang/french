@@ -114,7 +114,7 @@ ernestdefoe-skylight:
         list: Liste
     help:
       hc: 'Texte gris, plus foncé et des bordures plus marquées.'
-      nudged: 'Cette couleur a été légèrement assombrie (ou éclaircie en mode sombre) afin que le texte reste lisible.'
+      nudged: 'Les liens et le texte de cette couleur sont légèrement assombris (ou éclaircis en mode sombre) afin de rester lisibles. Les boutons conservent la couleur choisie.'
       rt: 'Panneaux opaques, sans flou. Cette fonctionnalité est également activée par les paramètres de votre appareil.'
     labels:
       bg: Arrière-plan
