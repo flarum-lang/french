@@ -5,9 +5,15 @@ CHANGELOG
 5.0.22 (XXXX-XX-XX)
 -------------------
 
+**General changes**:
+
+* Updated Flarum core translations (23 added).
+
+
 **Updated translations for extensions**:
 
 * [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (1 changed, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (1 changed, 100% complete)
 
 
 All changes: [5.0.21...5.0.22](https://github.com/flarum-lang/french/compare/5.0.21...5.0.22).
