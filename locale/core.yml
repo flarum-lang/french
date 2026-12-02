@@ -88,8 +88,37 @@ core:
         driver_options:
           default: 'Recherche dans la base de données par défaut'
         driver_text: 'Sélectionnez un pilote à utiliser pour rechercher ce modèle.'
+        min_length_label: 'Longueur minimale de recherche'
         no_other_drivers: 'Aucun pilote de recherche n''est encore disponible. Installez une extension de pilote de recherche pour pouvoir le configurer.'
         section_label: 'Rechercher des pilotes'
+      sessions:
+        config_override:
+          help: 'La durée des sessions est définie dans le fichier config.php et ne peut pas être modifiée ici.'
+          label: 'Configuré dans config.php'
+        cookie_expires_on_close_help: 'Déconnectez les utilisateurs lorsqu’ils ferment leur navigateur, plutôt que de les laisser connectés jusqu’à l’expiration de leur session. Utile sur les ordinateurs partagés.'
+        cookie_expires_on_close_label: 'Mettre fin aux sessions lorsque le navigateur se ferme'
+        disabled: Désactivé
+        duration_unit_label: Unité
+        duration_value_label: Longueur
+        enabled: Activé
+        lifetime_help: 'Durée pendant laquelle une session peut rester inactive avant d''être supprimée. La valeur par défaut est de 120 minutes.'
+        lifetime_label: 'Durée de la session (minutes)'
+        never_expires: 'N’expire jamais'
+        section_label: Sessions
+        token_types:
+          session:
+            help: 'Combien de temps une personne reste-t-elle connectée après s''être connectée sans avoir choisi l''option « Se souvenir de moi ».'
+            label: 'Durée de connexion'
+          session_remember:
+            help: 'Combien de temps une personne reste-t-elle connectée lorsqu''elle choisit d''être mémorisée ? Cela inclut également la connexion via un autre service, qui est toujours mémorisé.'
+            label: 'Durée de « Se souvenir de moi »'
+        units:
+          days: jours
+          hours: heures
+          minutes: minutes
+          seconds: secondes
+          weeks: semaines
+          years: années
       title: Avancé
     announcements:
       about: 'Dernières actualités et annonces issues de la communauté officielle de Flarum sur discuss.flarum.org.'
