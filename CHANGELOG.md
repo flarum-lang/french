@@ -11,6 +11,11 @@ CHANGELOG
 * Updated validation translations (2 added).
 
 
+**Added support for new extensions**:
+
+* [`linkrobins/flarum-warble`](https://github.com/linkrobins/warble) (100% complete)
+
+
 **Updated translations for extensions**:
 
 * [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (1 changed, 100% complete)
