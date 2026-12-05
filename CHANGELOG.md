@@ -14,7 +14,13 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (1 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (26 added, 100% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (2 added, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (1 changed, 100% complete)
+* [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) (7 added, 2 changed, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (1 added, 100% complete)
+* [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) (2 added, 100% complete)
+* [`fof/user-directory`](https://github.com/FriendsOfFlarum/user-directory) (1 added, 100% complete)
 
 
 All changes: [5.0.21...5.0.22](https://github.com/flarum-lang/french/compare/5.0.21...5.0.22).
