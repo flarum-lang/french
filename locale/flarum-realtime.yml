@@ -38,6 +38,9 @@ flarum-realtime:
     push:
       discussion-list-new-activity: '{count, plural, one {Afficher # discussion mise à jour} other {Afficher # discussions mises à jour}}'
       discussion-list-new-activity-with-auto-release: '{count, plural, one {# discussion a} other {# discussion ont}} une nouvelle activité qui sera publiée dans {releaseTimeout} secondes. Cliquez pour afficher maintenant.'
+    session-ended:
+      log-in: '=> core.ref.log_in'
+      message: 'Votre session a expiré ; cette page ne s''actualise donc plus. Connectez-vous à nouveau pour continuer.'
     typing-indicator:
       anonymous-user: '[Masqué]'
       hidden-user: '{username} (masqué)'

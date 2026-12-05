@@ -5,11 +5,13 @@
 fof-profile-image-crop:
   forum:
     modal:
+      animation_flattened: 'Cette animation ne pouvant pas être conservée, votre avatar sera une image fixe.'
       crop_too_small: 'La zone sélectionnée est trop petite — sélectionnez au moins {size} × {size} pixels pour obtenir un avatar net.'
       error:
         failed_to_load_cropper: 'Échec du chargement du recadreur d''image.'
         generic_resize: 'Une erreur s''est produite lors du recadrage et du redimensionnement de l''image.'
         get_image_data: 'Échec du recadrage. Assurez-vous que la protection contre la prise d''empreintes numériques de votre navigateur soit désactivée.'
+        unreadable_image: 'Ce fichier n’a pas pu être ouvert en tant qu’image. Essayez une image au format JPEG, PNG ou WebP.'
       help_text: "Le transfert d'une image peut échouer si les paramètres de confidentialité de votre navigateur sont très stricts. Si vous rencontrez des difficultés, essayez de désactiver la protection contre les empreintes digitales. Sinon, vous pouvez <disableCrop>désactiver complètement le recadrage</disableCrop>.\n"
       submit_button: Transférer
       submit_crop_button: 'Recadrer et transférer'

@@ -51,6 +51,7 @@ fof-cookie-consent:
       accept: Accepter
       decline: Décliner
       description: 'Ce site utilise des cookies. Vous pouvez gérer vos préférences ou accepter tous les cookies.'
+      label: 'Consentement aux cookies'
       learn_more: 'En savoir plus'
       preferences: 'Gérer vos préférences'
     categories:

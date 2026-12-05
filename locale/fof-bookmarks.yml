@@ -5,14 +5,19 @@
 fof-bookmarks:
   admin:
     settings:
+      discussion_bookmarks: 'Activer les favoris de discussion'
+      discussion_bookmarks_help: 'Permet aux utilisateurs d’ajouter des discussions à leurs favoris. Lorsque cette option est désactivée, les discussions ajoutées aux favoris sont masquées partout, y compris sur la page des favoris, mais celles qui existent déjà sont conservées.'
       independent_button: 'Affiche le contrôle des favoris dans la barre latérale de discussion'
-      independent_button_help: 'Lorsque cette option est désactivée, le contrôle apparaît dans le menu déroulant de la discussion.'
+      independent_button_help: 'Lorsque cette option est désactivée, le contrôle apparaît dans le menu déroulant de la discussion. Ne s’applique que lorsque les favoris de discussion sont activés.'
+      post_bookmarks: 'Activer les favoris de publication'
+      post_bookmarks_help: 'Permet aux utilisateurs d’ajouter des messages à leurs favoris. Lorsque cette option est désactivée, les messages ajoutés aux favoris sont masqués partout, y compris sur la page des favoris, mais ceux qui existent déjà sont conservés.'
       post_button_position: 'Position du bouton « Favori » dans les messages'
       post_button_position_actions: 'Sous le message (actions rapides)'
       post_button_position_header: 'Au-dessus du message (en-tête)'
+      post_button_position_help: 'Ne s’applique que lorsque les favoris de publication sont activés.'
       post_button_position_menu: 'Dans le menu du message (3 points)'
       post_header_badge: 'Marquer les messages ajoutés aux favoris'
-      post_header_badge_help: 'Affiche un marqueur au-dessus d''un message ajouté aux favoris. S''applique uniquement lorsque le bouton ne se trouve pas dans l''en-tête.'
+      post_header_badge_help: 'Affiche un marqueur au-dessus d''un message ajouté aux favoris. Ne s’applique que lorsque les favoris de discussion sont activés et que le bouton ne se trouve pas dans l''en-tête.'
   forum:
     alert:
       added: 'Favori ajouté !'
@@ -28,6 +33,8 @@ fof-bookmarks:
     page:
       hero:
         subtitle: 'Les discussions et les messages que vous avez enregistrés pour y revenir plus tard.'
+        subtitle_discussions: 'Les discussions que vous avez enregistrées pour y revenir plus tard.'
+        subtitle_posts: 'Les messages que vous avez enregistrés pour y revenir plus tard.'
         title: Favoris
       link: Favoris
       tab:

@@ -23,6 +23,7 @@ fof-user-directory:
       load_more_button: '=> core.ref.load_more'
       nav: 'Répertoire des utilisateurs'
       refresh_tooltip: '=> core.forum.index.refresh_tooltip'
+      sort_toggle_accessible_label: 'Modifier l''ordre de tri de la liste des utilisateurs'
       usercard:
         discussion-count: '{count, plural, one { {count} discussion} other {{count} discussions}}'
         post-count: '{count, plural, one { {count} message} other {{count} messages}}'
