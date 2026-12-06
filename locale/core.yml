@@ -135,6 +135,16 @@ core:
       view_all: 'Tout afficher sur discuss.flarum.org'
     appearance:
       allow_user_color_scheme_label: 'Permettre aux utilisateurs de choisir leur propre thème'
+      app_icon_background_help: 'Remplit les parties transparentes de l''icône de l''application sur iPhone et iPad, la zone qui l''entoure sur Android, ainsi que l''écran de démarrage.'
+      app_icon_background_label: 'Arrière-plan de l''icône de l''application'
+      app_icon_heading: 'Icône de l''application'
+      app_icon_preview_android_label: Android
+      app_icon_preview_apple_label: 'iPhone et iPad'
+      app_icon_text: 'Transférer une image carrée d''au moins 512 pixels de large, qui s''affichera sur les téléphones lorsqu''un utilisateur ajoutera le forum à son écran d''accueil. Si vous ne transférez pas de favicon, cette image sera également utilisée comme favicon.'
+      app_start_page_help: 'La page qui s''ouvre lorsque l''on lance l''application depuis l''écran d''accueil. Sur Android, cette modification s''applique lors de la prochaine mise à jour de l''application par le navigateur. Sur les iPhone et les iPad, aucune vérification n''est effectuée une fois que l''application figure sur l''écran d''accueil ; la modification ne s''applique donc qu''aux applications ajoutées par la suite.'
+      app_start_page_label: 'Page d''accueil de l''application'
+      app_start_page_options:
+        home_page: 'Identique à la page d''accueil'
       color_scheme_label: 'Thème (par défaut)'
       color_schemes:
         auto_mode_label: 'Système utilisateur ou préférence configurée'
@@ -167,8 +177,19 @@ core:
       logo_dark_mode_text: 'Transférez une autre image qui sera affichée lorsque le mode sombre est activé.'
       logo_heading: Logo
       logo_text: 'Transférez une image qui sera affichée à la place du titre du forum.'
+      open_as_app_help: 'Sur les téléphones, le forum s''ouvre depuis l''écran d''accueil dans une fenêtre distincte, sans la barre d''outils du navigateur, et affiche un écran de démarrage pendant le chargement : l''icône de l''application apparaît en arrière-plan de cet écran, qu''il s''agisse d''un iPhone, d''un iPad ou d''un Android. Une icône d''application est nécessaire.'
+      open_as_app_label: 'Ouvrir en tant qu''application depuis l''écran d''accueil'
+      sections:
+        custom_code:
+          description: 'Ajoutez votre propre code HTML et CSS à chaque page du forum.'
+          label: 'Code personnalisé'
+        logos:
+          description: 'Les images qui permettent d''identifier votre forum dans l''en-tête, les onglets du navigateur, les courriels et les écrans d''accueil.'
+          label: 'Logos & Icônes'
       show_theme_selector_help: 'Permettre aux utilisateurs de basculer entre les thèmes disponibles à l''aide d''un élément de contrôle situé dans l''en-tête.'
       show_theme_selector_label: 'Afficher le sélecteur de thème'
+      splash_screen_background_help: 'Remplit la zone autour de l''icône de l''application, de la même manière sur iPhone, iPad et Android. Laissez ce champ vide pour utiliser la couleur d''arrière-plan de l''icône de l''application.'
+      splash_screen_background_label: 'Arrière-plan de l''écran de démarrage'
       title: Apparence
     basics:
       abandoned_extensions_heading: 'Extensions abandonnées'
@@ -190,9 +211,15 @@ core:
       display_name_text: 'Sélectionnez le pilote qui doit être utilisé pour les noms d''affichage des utilisateurs. Par défaut, le nom d''utilisateur est affiché.'
       forum_description_heading: 'Description du forum'
       forum_description_text: 'Saisissez une ou deux courtes phrases qui décrivent votre forum. Ces phrases apparaîtront dans la balise méta et dans les moteurs de recherche.'
+      forum_short_name_heading: 'Nom court'
+      forum_short_name_text: 'Jusqu''à 16 caractères, utilisés lorsque le titre du forum est trop long : sous l''icône du forum sur l''écran d''accueil d''un téléphone, et lorsqu''un utilisateur ajoute le forum comme moteur de recherche dans son navigateur. En l''absence de mot court, c''est le titre du forum qui est utilisé, tronqué à un mot entier s''il est trop long.'
       forum_title_heading: 'Titre du forum'
       home_page_heading: 'Page d''accueil'
       home_page_text: 'Sélectionnez la page que les utilisateurs verront en premier lorsqu''ils visiteront votre forum.'
+      sections:
+        extensions:
+          description: 'Gardez un œil sur les extensions qui ne sont plus maintenues par leurs auteurs.'
+          label: Extensions
       show_language_selector_label: 'Afficher le sélecteur de langue'
       slug_driver_heading: 'Pilote de l''identifiant texte unique : {model}'
       slug_driver_options:
