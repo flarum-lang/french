@@ -220,7 +220,24 @@ core:
         extensions:
           description: 'Gardez un œil sur les extensions qui ne sont plus maintenues par leurs auteurs.'
           label: Extensions
+        forum:
+          description: 'Comment votre forum est nommé et décrit aux visiteurs et aux moteurs de recherche.'
+          label: Forum
+        home:
+          description: 'Ce que les visiteurs voient lorsqu''ils arrivent pour la première fois.'
+          label: 'Page d''accueil'
+        language:
+          description: 'La langue dans laquelle s''affiche votre forum.'
+          label: Langue
+        members:
+          description: 'Comment les membres sont nommés et représentés sur le forum.'
+          label: Membres
+        urls:
+          description: 'Comment sont rédigés les liens vers les discussions et les profils.'
+          label: Liens
       show_language_selector_label: 'Afficher le sélecteur de langue'
+      show_post_source_label: 'Afficher la source des messages'
+      show_post_source_text: 'Ajoute une petite mention « via… » à côté de l''auteur des messages publiés via l''API ou une application connectée, et active le filtre par source dans la recherche de messages.'
       slug_driver_heading: 'Pilote de l''identifiant texte unique : {model}'
       slug_driver_options:
         discussions:
@@ -271,6 +288,7 @@ core:
       queue_paused_warning: 'Le traitement de la file d''attente est suspendu (file d''attente : {queues}). Les tâches s''accumuleront jusqu''à ce qu''il reprenne.'
       status:
         headers:
+          image-driver: 'Pilote d''image'
           queue-driver: 'Pilote de file d''attente'
           scheduler-status: Planificateur
           session-driver: 'Pilote de session'
@@ -303,6 +321,9 @@ core:
       delete_button: 'Supprimer le groupe'
       delete_confirmation: 'Êtes-vous sûr de vouloir supprimer ce groupe ? Les membres du groupe ne seront pas supprimés.'
       hide_label: 'Masquer sur le forum'
+      icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
+      icon_image_label: '=> core.ref.icon_image'
+      icon_image_text: '=> core.ref.icon_image_text'
       icon_label: '=> core.ref.icon'
       icon_text: '=> core.ref.icon_text'
       name_label: Nom
@@ -316,6 +337,8 @@ core:
       title: '=> core.ref.custom_header_title'
     email:
       addresses_heading: Adresses
+      bounce_handling_heading: 'Gestion des rebonds'
+      bounce_handling_text: 'Lorsque votre fournisseur de messagerie signale qu''une adresse a fait l’objet d’un rejet définitif ou a été marquée comme indésirable, Flarum peut signaler l''utilisateur concerné et, si vous le souhaitez, cesser de lui envoyer des courriels, afin de protéger votre réputation d''expéditeur.'
       description: 'Configurez le pilote, les paramètres et les adresses que votre forum utilisera pour envoyer des courriels.'
       driver_heading: 'Sélectionner un pilote'
       driver_label: Pilote
@@ -334,6 +357,8 @@ core:
       mail_mailgun_domain_label: Domaine
       mail_mailgun_region_label: Région
       mail_mailgun_secret_label: 'Clé secrète'
+      mail_mailgun_webhook_signing_key_help: 'Clé de signature du webhook HTTP de Mailgun, utilisée pour vérifier les webhooks entrants relatifs aux rebonds et aux plaintes. Elle se trouve dans votre tableau de bord Mailgun, sous Paramètres → Webhooks. Elle est indispensable pour la gestion des rebonds.'
+      mail_mailgun_webhook_signing_key_label: 'Clé de signature du Webhook'
       mail_password_label: '=> core.ref.password'
       mail_port_label: Port
       mail_postmark_message_stream_label: 'Flux de messages'
