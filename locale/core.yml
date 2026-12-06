@@ -366,17 +366,29 @@ core:
       mail_smtp_verify_peer_help: 'Vérifiez le certificat SSL du serveur lorsque vous utilisez le chiffrement TLS ou SSL. Ne désactivez cette option que si votre serveur de messagerie utilise un certificat auto-signé.'
       mail_smtp_verify_peer_label: 'Vérifier le certificat SSL'
       mail_username_label: '=> core.ref.username'
+      mailgun_description: 'Envoyez des courriels via l''API HTTP de Mailgun. Saisissez le nom de domaine et la clé secrète de votre compte Mailgun, puis sélectionnez la région correspondant à votre nom de domaine.'
       mailgun_heading: 'Paramètres de Mailgun'
       not_sending_message: 'Flarum n''envoie actuellement pas de courriel. Cela peut être dû au pilote sélectionné ou à une erreur dans sa configuration.'
       postmark_description: 'Envoyer un courriel via l''API HTTP de Postmark. Il est possible de spécifier un flux de messages afin d''utiliser un flux autre que celui par défaut.'
       postmark_heading: 'Paramètres de Postmark'
+      register_webhook_button: 'Enregistrer un webhook auprès du fournisseur'
+      register_webhook_success: 'Webhook enregistré auprès de votre fournisseur de messagerie.'
+      sections:
+        sending:
+          description: 'D''où proviennent les courriels de votre forum et comment sont-ils envoyés.'
+          label: Envoi
       send_test_mail_button: Envoyer
       send_test_mail_heading: 'Envoyer un courriel de test'
       send_test_mail_success: 'Le courriel de test a été envoyé !'
       send_test_mail_text: 'Cela enverra un courriel utilisant la configuration spécifiée ci-dessus à votre adresse de courriel {email}.'
       smtp_description: 'Configurez les paramètres de connexion SMTP. Configurations courantes : port 587 avec TLS ou port 465 avec SSL.'
       smtp_heading: 'Paramètres SMTP'
+      suppress_bounced_help: 'Lorsque cette option est activée, les utilisateurs dont l''adresse a renvoyé un message d''erreur ou qui ont déposé une plainte pour spam ne recevront pas les courriels de notification tant qu''ils n''auront pas mis à jour et confirmé leur adresse.'
+      suppress_bounced_label: 'Ne plus envoyer de courriels aux adresses en rebond'
       title: '=> core.ref.email'
+      unregister_webhook_button: 'Retirer le webhook auprès du fournisseur'
+      unregister_webhook_success: 'Webhook supprimé de votre fournisseur de messagerie.'
+      webhook_password_label: 'Mot de passe du Webhook'
     extension:
       abandoned_no_replacement: 'Cette extension n''est plus maintenue par son auteur et pourrait ne plus recevoir de mises à jour.'
       abandoned_with_replacement: 'Cette extension a été remplacée par {replacement}. Envisagez de migrer vers le paquet de remplacement.'
