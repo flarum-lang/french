@@ -21,7 +21,7 @@ CHANGELOG
 * [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (1 changed, 100% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (26 added, 100% complete)
 * [`flarum/realtime`](https://github.com/flarum/realtime) (2 added, 100% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (1 changed, 92% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (1 changed, 89% complete)
 * [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) (7 added, 2 changed, 100% complete)
 * [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (1 added, 100% complete)
 * [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) (2 added, 100% complete)
