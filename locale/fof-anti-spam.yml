@@ -11,6 +11,9 @@ flarum-audit:
         marked_as_spammer: 'A marqué {username} comme polluposteur'
 fof-anti-spam:
   admin:
+    ai:
+      feature_description: "Demande au modèle si les messages, les titres de discussion et les champs de profil provenant des comptes surveillés par le filtre de contenu FoF Anti Spam sont des indésirables.\n"
+      feature_label: 'Contrôles anti-spam'
     blocked_registrations:
       attempted-at: 'Tentative sur'
       button: 'Inscriptions bloquées'

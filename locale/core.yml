@@ -389,6 +389,7 @@ core:
       unregister_webhook_button: 'Retirer le webhook auprès du fournisseur'
       unregister_webhook_success: 'Webhook supprimé de votre fournisseur de messagerie.'
       webhook_password_label: 'Mot de passe du Webhook'
+      webhook_url_label: 'URL du webhook'
     extension:
       abandoned_no_replacement: 'Cette extension n''est plus maintenue par son auteur et pourrait ne plus recevoir de mises à jour.'
       abandoned_with_replacement: 'Cette extension a été remplacée par {replacement}. Envisagez de migrer vers le paquet de remplacement.'
