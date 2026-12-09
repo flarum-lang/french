@@ -143,6 +143,8 @@ flarum-audit:
         logged_in_with_provider: 'S''est connecté au compte de {username} en utilisant {provider}'
         logged_out: 'S''est déconnecté au compte de {username}'
         logged_out_everywhere: 'Déconnexion du compte {username} sur tous les appareils'
+        login_failed: 'A échoué à se connecter au compte de {username}'
+        login_failed_unmatched: 'A échoué à se connecter avec un nom d''utilisateur ou une adresse courriel inconnu(e)'
         nickname_request_approved: 'A approuvé la demande de modification de pseudonyme de {username} de {old_nickname} en {new_nickname}'
         nickname_request_rejected: 'A refusé la demande de modification de pseudonyme de {username}'
         nickname_requested: 'A demandé un nouveau pseudonyme {new_nickname} pour l''utilisateur {username}'

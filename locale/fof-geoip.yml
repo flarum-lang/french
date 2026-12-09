@@ -37,6 +37,9 @@ fof-geoip:
       request_url_label: 'URL de la requête'
       response_headers_label: 'En-têtes de réponse'
       service_forced: 'Le service de recherche est défini sur {service} par un prolongateur ; il ne peut donc pas être modifié ici.'
+      service_internetdata_access_key_help: 'Une clé gratuite obtenue sur app.internetdata.io permet de consulter les données relatives au pays et au réseau. Une clé payante ajoute l''organisation, la ville, la région, le code postal et les coordonnées.'
+      service_internetdata_description: 'Utilisez <b>https://internetdata.io</b> pour récupérer des données sur les pays et les réseaux. Un quota épuisé est refusé jusqu''à sa réinitialisation, et les requêtes doivent attendre le prochain jour UTC. Une clé gratuite provenant de <b>https://app.internetdata.io</b> est requise, et un forfait payant ajoute l''organisation, la ville, la région, le code postal et les coordonnées. Voir <b>https://docs.internetdata.io/api/rate-limits</b>.'
+      service_internetdata_label: InternetData
       service_ipapi-pro_description: 'Utilisez <b>https://members.ip-api.com/#pricing</b>. Le plan Pro permet une utilisation illimitée.'
       service_ipapi-pro_label: 'Adresse IP de l''API Pro'
       service_ipapi_description: 'Utilisez <b>COPY00</b> pour effectuer gratuitement jusqu''à 45 recherches par minute. Si vous en faites plus, les demandes seront mises en file d''attente et consultées une fois que la fenêtre de temps sera réinitialisée.'
