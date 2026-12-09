@@ -2,6 +2,23 @@ CHANGELOG
 =========
 
 
+5.0.23 (XXXX-XX-XX)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (1 added).
+
+
+**Updated translations for extensions**:
+
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (2 added, 90% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (15 added, 100% complete)
+
+
+All changes: [5.0.22...5.0.23](https://github.com/flarum-lang/french/compare/5.0.22...5.0.23).
+
+
 5.0.22 (2026-12-08)
 -------------------
 
