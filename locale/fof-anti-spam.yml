@@ -17,6 +17,7 @@ fof-anti-spam:
     blocked_registrations:
       attempted-at: 'Tentative sur'
       button: 'Inscriptions bloquées'
+      delete_confirmation: 'Supprimer cet enregistrement d''une inscription bloquée ? Cette action est irréversible.'
       delete_entry: 'Supprimer l''entrée'
       email: 'Adresse de courriel'
       evidence:
@@ -88,6 +89,13 @@ fof-anti-spam:
         advanced_block_patterns_help: 'Les modèles d''expressions régulières personnalisés pour les utilisateurs avancés. À utiliser avec précaution : les modèles non valides seront ignorés. Le format doit être un tableau JSON d''objets avec les clés « pattern » et « description » (facultative).'
         advanced_block_patterns_label: 'Modèles avancés (expressions régulières)'
         advanced_patterns_heading: 'Modèles de blocs avancés'
+        ai_heading: 'Vérification IA'
+        ai_hold_help: "Un nouveau message dont le score pourrait atteindre le seuil de spam grâce à l'IA reste en attente, masqué et signalé aux modérateurs comme étant en cours de vérification, jusqu'à ce que l'IA l'ait évalué : il est publié s'il ne s'agit pas d'un indésirable, ou retenu pour approbation si c'en est. Sans cette option, un tel message est immédiatement publié puis masqué par la suite si l'IA le considère comme indésirable, une fois ses notifications déjà envoyées. Tout message que l'IA n'a pas évalué dans un délai de 10 minutes est publié, ce qui nécessite que le planificateur de tâches soit actif.\n"
+        ai_hold_label: 'Conserver les messages que l''IA pourrait masquer jusqu''à ce qu''elle les ait évalués'
+        ai_introduction: "Un modèle IA peut évaluer le contenu des messages, des titres de discussion et des champs de profil des comptes surveillés, et augmenter le score de spam lorsqu’il identifie un élément comme indésirable. Il ne réduit jamais ce score et n’est sollicité que lorsque son évaluation pourrait influencer le résultat. Les discussions privées, les noms d’utilisateur et tout ce qui est saisi lors de l’inscription ne sont jamais transmis. Un message est évalué dès qu’il est enregistré : via un processus de file d’attente, en arrière-plan ; sinon, à la fin de la requête, qui attend alors la réponse du modèle. Si un appel échoue ou si une limite est atteinte, les autres contrôles prennent la décision seuls. Activez cette fonctionnalité et choisissez son modèle sur la page <a>IA</a>. Définissez-y également une limite quotidienne de jetons : un compte peut générer au maximum 20 appels par heure, mais de nombreux nouveaux comptes peuvent en générer beaucoup plus.\n"
+        ai_score_help: "Avec les seuils par défaut, à 30, l'IA peut signaler seule un message à un modérateur, mais pas de le masquer. À partir du seuil de spam ou au-delà, l'IA peut, à elle seule, mettre un message en attente de validation ou refuser un champ de profil. En dessous de ce seuil, un champ de profil n'est refusé que lorsque d'autres contrôles s'ajoutent pour atteindre le seuil de spam. À 0, rien n'est envoyé.\n"
+        ai_score_label: 'Score à partir duquel l''IA le classe comme indésirable (0-100)'
+        ai_summary: "Au cours des 30 derniers jours : l’IA a évalué {judged, plural, one {# message} other {# messages}} et en a bloqué {caught} que les autres contrôles avaient laissées passer. Les modérateurs en ont confirmé {confirmed} et invalidé {overturned}. Les membres ont signalé {missed, plural, one {# message} other {# messages}} comme étant du indésirable alors que l’IA les avait jugées conformes.\n"
         allowed_domains_help: 'Les URL provenant de ces domaines ne seront pas signalées. Saisissez un domaine par ligne. Le domaine de votre forum est automatiquement ajouté à la liste blanche.'
         allowed_domains_label: 'Domaines autorisés'
         allowlist_heading: 'Liste blanche de domaines'
@@ -99,7 +107,7 @@ fof-anti-spam:
         blocked_words_help: 'Mots ou expressions à bloquer comme spam. Saisissez-les sur une ligne chacun. La casse n''est pas prise en compte et seuls les mots entiers sont pris en compte. Par exemple, « viagra » correspondra à « viagra », mais pas à « niagara ».'
         blocked_words_label: 'Mots ou expressions bloqués'
         burst_minutes_label: 'En combien de minutes'
-        burst_post_count_help: "Dès qu'un nouveau compte a publié ce nombre de messages dans d'autres discussions au cours des minutes indiquées ci-dessous, chaque message supplémentaire est considéré comme du spam jusqu'à ce que le rythme de publication ralentisse. Cette règle s'applique uniquement aux nouveaux comptes, même lorsque tous les utilisateurs sont surveillés. Les messages publiés dans la discussion en cours ne sont pas pris en compte ; ainsi, une conversation au sein d'un fil de discussion n'est pas détectée. Les messages en attente de validation sont pris en compte, contrairement aux modifications. Si la valeur est 0, il n'y a pas de limite.\n"
+        burst_post_count_help: "Une fois qu'un nouveau compte a publié ce nombre de messages dans d'autres discussions au cours du nombre de minutes indiqué ci-dessous, tout message supplémentaire est considéré comme indésirable jusqu'à ce que le rythme ralentisse. Cela s'applique uniquement aux nouveaux comptes, même lorsque tous les utilisateurs sont surveillés. Les messages publiés dans la discussion en cours ne sont pas pris en compte, afin qu'une conversation dans un même fil ne soit pas bloquée. Les messages en attente d'approbation comptent également, mais pas les modifications. Avec 0, il n'y a aucune limite.\n"
         burst_post_count_label: 'Nombre de messages autorisés sur une courte période'
         detect_emails_help: 'Signalez le contenu contenant des adresses de courriel.'
         detect_emails_label: 'Détecter les adresses de courriel'
@@ -129,13 +137,17 @@ fof-anti-spam:
         held_email_domains_help: "Tout message publié depuis un nouveau compte dont l'adresse courriel appartient à l'un de ces domaines est mis en attente d'approbation, quel qu'en soit son contenu. Indiquez un domaine par ligne ; les sous-domaines sont inclus. Un compte est considéré comme nouveau tant qu'il respecte le nombre de messages publiés ou l'ancienneté indiqués ci-dessus, même lorsque tous les utilisateurs sont surveillés, et les messages en attente ne sont pris en compte dans le nombre de messages qu’une fois approuvés. Seuls les nouveaux messages sont mis en attente : les modifications sont gérées par le filtre de contenu. Cela s’applique même lorsque le filtre de contenu est désactivé. Les administrateurs, ainsi que toute personne appartenant à un groupe autorisé à masquer des discussions, ne sont jamais soumis à cette attente. Les modérateurs pouvant voir les signalements voient s’afficher le domaine correspondant.\n"
         held_email_domains_label: 'Domaines de messagerie à conserver'
         introduction: 'Détectez et signalez automatiquement les contenus indésirables provenant de nouveaux utilisateurs. Ce système surveille les publications et les discussions des nouveaux comptes afin de détecter les indicateurs courants de spam, tels que les numéros de téléphone, les adresses de courriel et les URL suspectes.'
-        monitor_all_users_help: "Vérifiez tous les messages, pas seulement ceux provenant de nouveaux comptes. Sans cela, un compte n’est plus jamais examiné une fois qu’il a dépassé les limites indiquées ci-dessous — ce qui est précisément le cas pour un membre dont le compte a été compromis ou pour un membre qui publie des messages inoffensifs pendant un certain temps avant de diffuser du spam. Les administrateurs, ainsi que toute personne dont le groupe peut masquer des discussions, ne font jamais l’objet d’une surveillance, quel que soit le cas. Attendez-vous à davantage de faux positifs de la part des membres établis ; vérifiez donc vos seuils avant d’activer cette fonctionnalité.\n"
+        monitor_after_password_change_help: "Considérez un compte comme nouveau à partir de son premier message après le changement de mot de passe, pour le décompte des messages et les délais mentionnés ci-dessus. Cela permet de repérer un pirate qui prend le contrôle du compte via la messagerie du propriétaire tout en conservant l'adresse courriel, mais cela permet également de vérifier les membres qui changent leur mot de passe pour des raisons courantes.\n"
+        monitor_after_password_change_label: 'Surveiller à nouveau les utilisateurs après un changement de mot de passe'
+        monitor_all_users_help: "Vérifiez tous les messages, pas seulement ceux provenant de nouveaux comptes. Sans cela, un compte n’est plus jamais examiné une fois qu’il a dépassé les limites indiquées ci-dessous — ce qui correspond précisément au cas où un compte ayant dépassé ces limites n’est réexaminé qu’après une longue période d’inactivité pour un membre ayant modifié son adresse courriel (ou son mot de passe, si cette option est activée ci-dessous). Cela permet d’éviter de passer à côté d’un compte piraté, d’un compte dont le pirate n’a modifié aucun de ces éléments, ou d’un compte qui publie des messages inoffensifs pendant un certain temps avant de se mettre à envoyer de l'indésirable. Les administrateurs, ainsi que toute personne dont le groupe peut masquer des discussions, ne font jamais l’objet d’une surveillance, quel que soit le cas. Attendez-vous à davantage de faux positifs de la part des membres établis ; vérifiez donc vos seuils avant d’activer cette fonctionnalité.\n"
         monitor_all_users_label: 'Surveiller tous les utilisateurs'
+        monitor_dormant_days_help: "Un compte qui publie à nouveau après un certain nombre de jours sans message public est considéré comme un nouveau compte : le compteur de messages et le délai mentionnés ci-dessus repartent à zéro à partir du premier message publié après cette interruption. Il en va de même en cas de changement d'adresse courriel, à compter du premier message publié après ce changement. C'est généralement ainsi qu'un compte piraté recommence à publier. Si le compteur est à 0, une période de silence ne réinitialise jamais le délai ; en revanche, une nouvelle adresse courriel le fait toujours.\n"
+        monitor_dormant_days_label: 'Surveiller à nouveau les utilisateurs après plusieurs jours sans message'
         monitor_hours_old_help: "Un compte est surveillé jusqu'à ce que ce nombre d'heures se soit écoulé depuis la publication de son premier message désormais accessible au public, et qu'il ait également dépassé le nombre de messages indiqué ci-dessus. Le décompte des heures commence à partir de ce message, et non à partir de l'inscription ; un compte n'a donc aucun intérêt à rester inactif avant de commencer à publier. Lorsque la valeur est égale à 0, seul le nombre de messages est pris en compte.\n"
         monitor_hours_old_label: 'Surveillez les utilisateurs jusqu''à plusieurs heures après leur premier message'
         monitor_post_count_help: "Un compte est surveillé jusqu'à ce qu'il ait publié plus que ce nombre de messages publics et qu'il ait également dépassé la limite d'âge indiquée ci-dessous. Les messages en attente de validation ne sont pas pris en compte tant qu'ils n'ont pas été validés.\n"
         monitor_post_count_label: 'Surveiller les utilisateurs jusqu''au nombre de messages'
-        monitor_window_held_only: 'Tous les utilisateurs étant déjà surveillés, les deux limites ci-dessous déterminent uniquement à quels comptes s''applique la restriction relative au domaine de messagerie.'
+        monitor_window_held_only: 'Tous les utilisateurs étant déjà surveillés, les limites ci-dessous déterminent uniquement à quels comptes s''applique la restriction relative au domaine de messagerie.'
         no_action_extensions: 'Installez les extensions flarum/approval et/ou flarum/flags pour activer les actions de modération automatiques. Les spams détectés seront gérés via la file d''attente d''approbation et le système de signalements intégrés à Flarum.'
         posting_rate_heading: 'Taux de publication'
         spam_threshold_help: 'Le contenu dont le score de spam est égal ou supérieur à cette valeur sera automatiquement refusé (nécessite l''extension flarum/approval).'
@@ -145,15 +157,15 @@ fof-anti-spam:
         thresholds_heading: 'Seuils de score de spam'
         user_targeting_heading: 'Ciblage des utilisateurs'
       default-actions:
-        delete_discussions_help: 'Cette option permet de supprimer définitivement toutes les discussions lancées par cet utilisateur. Lorsqu''elle est désactivée, les discussions sont supprimées en douceur.'
+        delete_discussions_help: 'Cette option supprimera définitivement toutes les discussions démarrées par cet utilisateur que le modérateur est autorisé à supprimer. Lorsqu''elle est désactivée, les discussions seront plutôt supprimées de manière temporaire, tout comme celles que le modérateur n''est pas autorisé à supprimer.'
         delete_discussions_label: 'Supprimer les discussions'
-        delete_posts_help: 'Cette option permet de supprimer définitivement tous les messages publiés par cet utilisateur. Lorsqu''elle est désactivée, les messages sont supprimés en douceur.'
+        delete_posts_help: 'Cette option supprimera définitivement tous les messages publiés par cet utilisateur que le modérateur est autorisé à supprimer. Lorsqu''elle est désactivée, les messages seront plutôt supprimés de manière temporaire, tout comme ceux que le modérateur n''est pas autorisé à supprimer.'
         delete_posts_label: 'Supprimer les messages'
         delete_user_help: 'Cette option permet de supprimer définitivement l''utilisateur. S''il est désactivé, l''utilisateur sera suspendu.'
         delete_user_label: 'Supprimer l''utilisateur'
         heading: 'Actions de modération par défaut'
-        introduction: 'Lorsqu''un utilisateur est marqué comme polluposteur, les modérateurs peuvent choisir parmi différentes actions pour traiter ce cas d''utilisation particulier. Ces paramètres vous autorisent à prédéfinir les actions que vous entreprendrez normalement, afin d''accélérer le processus, tout en autorisant des variations en cas de besoin.'
-        move_discussions_to_tags_help: 'Ceci déplacera toutes les discussions commencées par cet utilisateur vers le(s) étiquette(s) que vous avez spécifié(s). Effacez la sélection de l''étiquette pour laisser les discussions dans leur(s) étiquette(s) d''origine. N''a aucun effet si l''option « Supprimer les discussions » est activée.'
+        introduction: 'Lorsqu''un utilisateur est marqué comme polluposteur, les modérateurs peuvent choisir parmi différentes actions pour traiter ce cas d''utilisation particulier. Ces paramètres vous autorisent à prédéfinir les actions que vous entreprendrez normalement, afin d''accélérer le processus, tout en autorisant des variations en cas de besoin. Un modérateur ne se voit proposer que les options de suppression autorisées par ses propres permissions ; aucune action de suppression par défaut n’est appliquée à un modérateur qui ne dispose pas de cette autorisation.'
+        move_discussions_to_tags_help: 'Ceci déplacera toutes les discussions démarrées par cet utilisateur vers le(s) étiquette(s) que vous avez spécifié(s). Effacez la sélection de l''étiquette pour laisser les discussions dans leur(s) étiquette(s) d''origine. Les discussions supprimées ne sont pas déplacées.'
         move_discussions_to_tags_label: 'Déplacer les discussions vers une ou plusieurs étiquettes'
       sign_ups:
         heading: 'Vérifications lors de l’inscription'
@@ -167,6 +179,9 @@ fof-anti-spam:
         introduction: 'Ce forum effectue lui-même ces vérifications lors de chaque inscription, sans rien transmettre à un service externe. Les recherches effectuées auprès de StopForumSpam disposent d''un onglet dédié.'
         registration_throttle_help: 'Flarum limite la fréquence à laquelle une personne peut publier des messages, mais pas celle à laquelle elle peut créer des comptes. La valeur 0 désactive cette restriction. Gardez à l''esprit que les bureaux, les écoles et les réseaux mobiles partagent une même adresse entre de nombreuses personnes.'
         registration_throttle_label: 'Nombre de secondes entre deux inscriptions provenant d''une même adresse'
+        retention_heading: 'Tenue des registres'
+        retention_help: 'Les tentatives bloquées datant d''avant cette date sont supprimées une fois par jour, ce qui nécessite que le planificateur de Flarum soit en cours d''exécution. 0 permet de toutes les conserver. Les tentatives supprimées ne sont plus prises en compte dans les totaux, les graphiques et les analyses du tableau de bord. En dessous de 14 jours, la comparaison du tableau de bord avec la semaine précédente est faussée, car une partie ou la totalité de cette semaine a déjà été supprimée.'
+        retention_label: 'Supprimer les inscriptions bloquées après (jours)'
         throttle_heading: 'Limite de fréquence'
       stopforumspam:
         also_block_heading: 'Bloquer également'
@@ -205,9 +220,15 @@ fof-anti-spam:
         thresholds_heading: 'Quand bloquer'
         username_label: 'Vérification du nom d''utilisateur'
     statistics:
+      ai_judged_clean: '({count} que l''IA avait jugé(s) comme conforme(s))'
       awaiting_review: 'Signalements en attente de révision'
+      caught_by_ai: 'Par l''IA : {count}'
+      caught_by_members: 'Signalé comme indésirable par les membres : {count}'
+      caught_by_rules: 'Grâce aux règles du filtre de contenu : {count}'
       failed: 'Impossible de charger les statistiques relatives au spam.'
       heading: 'Protection anti-spam'
+      overturned: '({count} invalidé(s) par les modérateurs)'
+      posts_caught: 'Messages bloqués cette semaine'
       posts_flagged: 'Messages signalés comme spam'
       registrations_blocked: 'Inscriptions bloquées'
       this_week: '{count, plural, one {# cette semaine} other {# cette semaine}}'
@@ -232,19 +253,20 @@ fof-anti-spam:
       stopforumspam:
         blocked: 'Les détails de votre inscription ont été trouvés dans une base de données de prévention des utilisateurs indésirables, et votre inscription a donc été bloquée.'
     post:
+      ai_check_text: 'En cours de vérification par l''IA : il sera publié automatiquement, sauf s''il est jugé comme indésirable'
       flagged_as_spam_text: 'Détection automatique des spams - score {score}'
       held_email_domain_text: 'En attente de validation : nouveau compte avec une adresse courriel sur {domain}'
     sign_up:
       trap_label: 'Laisser ce champ vide'
     spammer_modal:
-      hard_delete_discussions_help: 'Cette option supprime définitivement toutes les discussions lancées par cet utilisateur. Lorsqu''elle est désactivée, les discussions sont masquées.'
+      hard_delete_discussions_help: 'Cette action supprimera définitivement toutes les discussions démarées par cet utilisateur que vous êtes autorisé à supprimer. Lorsque cette option est désactivée, les discussions seront simplement masquées, tout comme celles que vous n''êtes pas autorisé à supprimer.'
       hard_delete_discussions_label: 'Supprimer les discussions'
-      hard_delete_posts_help: 'Cette option supprime définitivement tous les messages (commentaires, réponses, etc.) publiés par cet utilisateur. Lorsqu''elle est désactivée, les messages sont masqués.'
+      hard_delete_posts_help: 'Cette action supprimera définitivement toutes les messages (commentaires, réponses, etc.) de cet utilisateur que vous êtes autorisé à supprimer. Lorsque cette option est désactivée, les messages seront simplement masqués, tout comme ceux que vous n''êtes pas autorisé à supprimer.'
       hard_delete_posts_label: 'Supprimer les messages'
       hard_delete_user_help: 'Cette option supprime définitivement l''utilisateur. S''il est désactivé, l''utilisateur sera suspendu.'
       hard_delete_user_label: 'Supprimer l''utilisateur'
       intro: 'Lorsqu''un utilisateur est marqué comme polluposteur, plusieurs actions sont entreprises, qui dépendent des extensions disponibles sur votre forum.'
-      move_discussions_tag_help: 'Ceci déplacera toutes les discussions commencées par cet utilisateur vers l''étiquette que vous avez spécifiée dans les paramètres du forum. Si cette option est désactivée, les discussions resteront dans leurs étiquettes actuelles.'
+      move_discussions_tag_help: 'Ceci déplacera toutes les discussions démarrées par cet utilisateur et qui n''ont pas été supprimées vers l''étiquette que vous avez spécifiée dans les paramètres du forum. Si cette option est désactivée, les discussions resteront dans leurs étiquettes actuelles.'
       move_discussions_tag_label: 'Déplacer les discussions vers l''étiquette de quarantaine'
       process_button: Procéder
       report_to_sfs_help: 'Les données de base de l''utilisateur (nom d''utilisateur, adresse de courriel, adresse IP) seront signalées à StopForumSpam. Cela empêchera l''utilisateur de s''inscrire sur d''autres forums utilisant le service StopForumSpam.'
