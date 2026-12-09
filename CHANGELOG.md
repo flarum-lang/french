@@ -12,7 +12,7 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (2 added, 90% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (24 added, 10 changed, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (15 added, 100% complete)
 
 
