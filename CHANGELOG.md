@@ -10,6 +10,13 @@ CHANGELOG
 * Updated Flarum core translations (1 added).
 
 
+**Added support for new extensions**:
+
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+
+
 **Updated translations for extensions**:
 
 * [`ekumanov/flarum-ext-forum-widgets`](https://github.com/ekumanov/flarum-ext-forum-stats-widget) (3 added, 100% complete)
