@@ -10,7 +10,7 @@ ianm-syndication:
         help: 'Affiche des icônes dans « Toutes les discussions », « Balises » et « Discussions » pour autoriser un accès facile aux flux.'
         label: 'Afficher les liens vers les flux Atom/RSS sur le forum'
       forum-link-format:
-        help: 'Sélectionnez le format (Atom ou RSS) à utiliser lorsque les liens sont affichés sur le forum.'
+        help: 'Le format (Atom ou RSS) des flux proposés aux navigateurs et aux lecteurs de flux, ainsi que celui des icônes de flux lorsqu’elles sont affichées.'
         label: 'Format du flux du forum'
       full-text:
         help: 'Si cette option est désactivée, les flux ne contiendront que des extraits de messages et les utilisateurs devront se rendre sur le forum lire leur intégralité. Il est recommandé de laisser cette option active afin de respecter les personnes qui suivent le forum à partir d''un agrégateur RSS - s''il y en a un.'

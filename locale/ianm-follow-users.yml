@@ -24,6 +24,9 @@ ianm-follow-users:
       view_followed_users_label: 'Afficher quels utilisateurs un membre suit'
     settings:
       button-on-profile-label: 'Afficher le bouton « Suivre » directement sur l''en-tête du profil de l''utilisateur'
+      quick-follow-help: 'Lorsque cette option est activée, le fait de cliquer sur « Suivre » pour une personne que l''utilisateur ne suit pas encore lui permet de la suivre immédiatement à ce niveau, sans confirmation préalable. Il peut modifier ce niveau par la suite.'
+      quick-follow-label: 'Suivi rapide'
+      quick-follow-off: 'Désactivé (demander quel type de suivi utiliser)'
       stats-on-profile-label: 'Afficher le nombre d''abonnés et d''abonnements sur le profil des utilisateurs'
   email:
     new_discussion_by_user:
@@ -76,6 +79,10 @@ ianm-follow-users:
     profile_page:
       no_followers: 'Il semble que vous n''ayez pas encore d''abonnés.'
       no_following: 'Il semble que vous ne suivez personne.'
+    quick_follow:
+      change_button: '=> ianm-follow-users.lib.change_follow_type'
+      followed_follow_message: 'Vous suivez désormais les nouvelles discussions de {username}.'
+      followed_lurk_message: 'Vous suivez désormais toutes les activités de {username}.'
     settings:
       block_follow: 'Empêcher les utilisateurs de me suivre'
       notify_new_discussion_label: 'Quelqu''un que je suis démarre une discussion'

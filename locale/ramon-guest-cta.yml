@@ -18,6 +18,8 @@ ramon-guest-cta:
       position_end: 'À la fin de la discussion'
       position_help: 'Insérer la bannière d''invitation entre ce numéro de message et le suivant.'
       position_label: 'Position de l''invitation (après quel numéro de message)'
+      show_hero_cta_help: 'Ajoute les boutons sous le message de bienvenue du forum sur la page d''accueil. Utile sur les téléphones, où l''en-tête masque ses propres boutons « Se connecter » et « S''inscrire ».'
+      show_hero_cta_label: 'Afficher les boutons « Se connecter » / « S''inscrire » à la fin de la bannière de bienvenue destinée aux invités'
       show_post_cta_help: 'Afficher une carte « Se connecter » / « S''inscrire » entre les messages d''une discussion, visible uniquement par les invités. Utiliser le paramètre de position pour choisir après combien de messages elle doit apparaitre.'
       show_post_cta_label: 'Afficher une invitation à s''inscrire après un certain nombre de messages pour les invités'
   forum:

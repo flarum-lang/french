@@ -19,6 +19,8 @@ flarum-audit:
         member_removed: 'A retiré {username} d''une conversation privée'
         message_deleted: 'A supprimé définitivement un message privé envoyé par {username}'
         message_edited: 'A modifié un message privé envoyé par {username}'
+        message_flagged: 'A signalé un message privé de {username}'
+        message_flags_dismissed: 'A rejeté les signalements d''un message privé de {username}'
         message_hidden: 'A supprimé un message privé envoyé par {username}'
         message_restored: 'A restauré un message privé envoyé par {username}'
         posted: 'A envoyé un message privé à {username}'
@@ -36,12 +38,14 @@ flarum-messages:
       delete_messages_forever_label: 'Supprimer définitivement les messages'
       delete_own_messages_label: 'Supprimer ses propres messages'
       edit_own_messages_label: 'Modifier ses propres messages'
+      flag_messages_label: 'Signaler des messages'
       message_groups_label: 'Démarrer des conversations avec des groupes'
       message_users_without_permission_label: 'Envoyer des messages à des utilisateurs ne disposant pas de l''autorisation d''envoyer des messages'
       remove_members_label: 'Retirer des personnes des conversations de groupe'
       send_messages_label: 'Envoyer des messages privés'
       send_without_throttle_label: 'Envoyer des messages sans limitation de débit'
       view_ips_label: 'Afficher les adresses IP des messages'
+      view_message_flags_label: 'Afficher et rejeter les messages signalés'
     sections:
       groups:
         description: 'Conversations démarrées avec plusieurs membres à la fois.'
@@ -128,7 +132,22 @@ flarum-messages:
       delete_forever_button: '=> core.ref.delete_forever'
       delete_forever_confirmation: 'Êtes-vous sûr de vouloir supprimer définitivement ce message ? Cette action est irréversible.'
       edit_button: '=> core.ref.edit'
+      report_button: Signaler
       restore_button: '=> core.ref.restore'
+    message_flag_modal:
+      dismiss_button: 'Rejeter les signalements'
+      edited_text: (modifié)
+      privacy_text: 'Vous ne pouvez pas ouvrir cette conversation. Il s''agit des messages que les personnes à l''origine du signalement ont choisi de partager, tels qu''ils figuraient au moment du signalement.'
+      reported_by_text: 'Signalé par {username} {time}'
+      reported_by_with_reason_text: 'Signalé par {username} pour {reason} {time}'
+      reported_label: Signalé
+      show_copy_button: 'Afficher ce qu’ils ont partagé ({count, plural, one {# message} other {# messages}})'
+      title: 'Message signalé'
+    message_flags:
+      empty_text: 'Aucun message signalé'
+      item_text: '{username} dans une conversation privée'
+      load_more_button: '=> core.ref.load_more'
+      title: 'Messages signalés'
     messages_page:
       cannot_send_message_button: 'Impossible d''envoyer un message'
       empty_text: 'Aucun nouveau message'
@@ -136,6 +155,7 @@ flarum-messages:
         subtitle: 'Vos conversations privées avec d''autres utilisateurs'
         title: Messages
       mark_all_as_read_tooltip: 'Tout marquer comme lu'
+      no_dialog_text: 'Choisissez une conversation pour la lire'
       refresh_tooltip: Actualiser
       send_message_button: 'Envoyer un message'
       stream:
@@ -167,6 +187,18 @@ flarum-messages:
       name_label: Nom
       submit_button: Enregistrer
       title: 'Renommer une conversation'
+    report_message:
+      confirmation_message: 'Merci d''avoir signalé ce message. Nos modérateurs vont l’examiner.'
+      dismiss_button: '=> core.ref.okay'
+      include_context_help: 'Les modérateurs pourront également voir jusqu''à {count} messages avant et après celui-ci, mais jamais le reste de la conversation.'
+      include_context_label: 'Partager les messages adjacents'
+      message_only_help: 'Les modérateurs ne verront que ce message. Ils ne peuvent pas ouvrir la conversation.'
+      reason_inappropriate_text: 'Ce message est offensant, injurieux ou enfreint nos <a>règles de la communauté</a>.'
+      reason_inappropriate_text_no_guidelines: 'Ce message est offensant ou injurieux.'
+      reason_other_placeholder: 'Veuillez indiquer à nos modérateurs quel est le problème'
+      reason_spam_text: 'Ce message est une publicité.'
+      submit_button: 'Signaler un message'
+      title: 'Signaler un message'
     search_source:
       conversation_with: 'Conversation avec {username}'
       heading: Messages
@@ -183,6 +215,8 @@ flarum-messages:
   lib:
     add_yourself_message: 'Vous ne pouvez pas vous ajouter à une conversation.'
     cannot_bring_back_message: 'Seule la personne qui a démarré la conversation, ou un modérateur, peut réintégrer une personne qui l''a quittée ou qui en a été exclue.'
+    cannot_remove_administrator_message: 'Seul un modérateur peut exclure des administrateurs d''une conversation.'
+    cannot_remove_member_message: 'Seul un modérateur peut modifier la liste des participants à la conversation.'
     dialog:
       group_title: '{names}{others, plural, =0 {} other { +#}}'
       private_group_title: 'Conversation privée'

@@ -5,6 +5,9 @@
 ianm-gravatar:
   admin:
     settings:
+      base-url:
+        helptext: 'Laissez vide pour utiliser gravatar.com. Si gravatar.com est bloqué ou trop lent, saisissez l''URL de l''avatar d''un miroir compatible avec Gravatar, tel que https://gravatar.loli.net/avatar/. Les gravatars acheminés via un proxy sont également récupérés à partir de ce site.'
+        title: 'URL miroir des Gravatars'
       defaults:
         helptext: "Que se passe-t-il lorsqu'une adresse de courriel n'a pas d'image Gravatar correspondante\_? Gravatar dispose d'un certain nombre d'options intégrées que vous pouvez utiliser par défaut. La plupart d'entre elles fonctionnent en prenant le hachage de l'adresse de courriel demandée et en l'utilisant pour générer une image thématique unique à cette adresse de courriel."
         identicon_label: "identicon\_: un motif géométrique basé sur le hachage de l'adresse de courriel"

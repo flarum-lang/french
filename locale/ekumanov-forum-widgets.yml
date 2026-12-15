@@ -57,8 +57,11 @@ ekumanov-forum-widgets:
       widget_layout_classic: 'Barre latérale (classique)'
       widget_layout_full_width: 'Pleine largeur (au-dessus de la liste des discussions)'
       widget_layout_help: 'Classique : widget compact dans la barre latérale. Pleine largeur : barre à une seule ligne au-dessus de la liste des discussions.'
+      widget_layout_help_widgets_core: 'Classique : widget compact dans la barre latérale. Pleine largeur : barre à une seule ligne au-dessus de la liste des discussions. Widgets Core : les statistiques deviennent un widget que vous pouvez placer via l''éditeur de mise en page FoF Widgets Core (actualisez cette page après avoir enregistré pour le voir apparaître) ; les paramètres de position de la barre indiqués ci-dessous sont alors ignorés. Dans les lignes en pleine largeur, la barre conserve son aspect en pleine largeur ; dans les colonnes latérales, elle adopte l''aspect compact de la barre latérale.'
+      widget_layout_widgets_core: 'Widgets Core (placé dans son éditeur de mise en page)'
       widget_position: 'Position du widget dans la barre latérale (priorité)'
       widget_position_help: 'Détermine l''emplacement du widget dans la barre latérale. Plus la valeur est faible (plus négative), plus le widget est placé vers le bas. Valeur par défaut : -10. Ne s''applique qu''à la disposition de la barre latérale.'
+      widgets_core_tile_title: 'Barre de statistiques du forum'
   forum:
     aria:
       collapse_details: 'Masquer les informations du forum'
