@@ -12,10 +12,17 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`ekumanov/flarum-ext-forum-widgets`](https://github.com/ekumanov/flarum-ext-forum-stats-widget) (3 added, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (31 added, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (24 added, 10 changed, 98% complete)
 * [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (3 added, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (15 added, 97% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (6 added, 100% complete)
+* [`ianm/gravatar`](https://github.com/imorland/gravatar) (2 added, 88% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (1 changed, 100% complete)
+* [`ramon/avocado`](https://github.com/ram0ng1/avocado) (2 added, 100% complete)
+* [`ramon/guest-cta`](https://github.com/ram0ng1/guest-cta) (2 added, 100% complete)
 
 
 All changes: [5.0.22...5.0.23](https://github.com/flarum-lang/french/compare/5.0.22...5.0.23).
