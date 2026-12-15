@@ -15,7 +15,7 @@ CHANGELOG
 * [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (24 added, 10 changed, 98% complete)
 * [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (3 added, 100% complete)
-* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (15 added, 100% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (15 added, 97% complete)
 
 
 All changes: [5.0.22...5.0.23](https://github.com/flarum-lang/french/compare/5.0.22...5.0.23).
