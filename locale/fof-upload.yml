@@ -22,7 +22,7 @@ fof-upload:
       mime_order: "Les règles sont évaluées de haut en bas et la première correspondance l'emporte ; veillez donc à placer les règles les plus spécifiques avant les règles générales.\n"
       mime_types: "Déterminez quels fichiers les membres peuvent transférer, où chaque type de fichier est stocké et comment il apparaît dans un message.\n"
       resize: "Décidez si vous souhaitez redimensionner vos images avant qu'elles ne soient téléchargées. Vous pouvez indiquer une largeur et une hauteur maximales, en pixels. Le processus de redimensionnement conserve le rapport hauteur/largeur des images.\n"
-      s3_acl: "S'applique à chaque objet transféré. Laissez ce champ vide pour utiliser la valeur par défaut du fournisseur (généralement « privé »).\nUtilisez <code>public-read</code> si les fichiers doivent être lisibles directement depuis le seau (bucket).\n"
+      s3_acl: "Envoyé avec chaque objet téléversé. Laissez vide pour ne rien envoyer : la valeur par défaut du fournisseur ou de l'espace de stockage mémoire s'applique (généralement privé).\nLaissez ce champ vide pour l'espace de stockage mémoire Amazon S3 dont les listes de contrôle d'accès (ACL) sont désactivées, ce qui est le paramètre par défaut depuis avril 2023.\nUtilisez <code>public-read</code> si les fichiers doivent être lisibles directement depuis l'espace de stockage mémoire.\n"
       s3_acl_unsupported: "{provider} ne prend pas en charge les listes de contrôle d'accès (ACL). Contrôlez plutôt l'accès public depuis le tableau de bord du fournisseur.\n"
       s3_compatible_storage: "Les paramètres suivants ne sont obligatoires que si vous utilisez un stockage compatible S3. Si vous utilisez AWS, vous pouvez les laisser vides.\n"
       s3_endpoint: "L'URL de l'API S3 du fournisseur — et non l'URL publique de votre seau (bucket). Amazon S3 n'en a pas besoin.\n"
@@ -218,6 +218,7 @@ fof-upload:
       no_files_made_it_to_upload: 'Veillez à ne transférer que des fichiers ne dépassant pas {max} Ko.'
       no_upload_tmp_folder: 'Absence du dossier tmp pour le transfert des fichiers.'
       partial_upload: 'Transfert partiel.'
+      storage_failed: 'Le fichier n''a pas pu être enregistré dans l''espace de stockage. Veuillez réessayer et contacter un administrateur si le problème persiste.'
       unsupported_type: 'L''adaptateur de transfert ne prend pas en charge le type MIME fourni : {mime}.'
       upload_blocked_by_php_extension: 'Une extension PHP a bloqué le transfert.'
   forum:

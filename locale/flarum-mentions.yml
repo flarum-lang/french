@@ -68,6 +68,8 @@ flarum-mentions:
       notify_group_mentioned_label: 'Quelqu''un mentionne un groupe dont je suis membre dans un message'
       notify_post_mentioned_label: 'Quelqu''un répond à un de mes messages'
       notify_user_mentioned_label: 'Quelqu''un me mentionne dans un message'
+    tag_mention:
+      unavailable_text: '[indisponible]'
     user:
       mentions_link: Mentions
   lib:

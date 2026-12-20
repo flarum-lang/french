@@ -67,6 +67,7 @@ fof-byobu:
     confirm:
       make_public: "Voulez-vous vraiment supprimer les destinataires et rendre cette discussion visible à tous ceux qui peuvent voir l'étiquette attribuée\_?"
     hero:
+      moved_to_messages: 'Les discussions privées sont désormais en lecture seule. Poursuivez vos conversations dans <a>Messages</a>.'
       title: '=> fof-byobu.forum.nav.nav_item'
     input:
       search_recipients: 'Rechercher un destinataire en saisissant le(s) premier(s) {count, plural, one {caractère} other {# caractères}}...'

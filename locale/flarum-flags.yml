@@ -21,6 +21,7 @@ flarum-flags:
     flag_post:
       confirmation_message: 'Merci d''avoir signalé ce message. Nos modérateurs vont l''examiner dès que possible.'
       dismiss_button: '=> core.ref.okay'
+      reason_details_label: Informations
       reason_details_placeholder: 'Informations complémentaires (facultatif)'
       reason_inappropriate_label: Inapproprié
       reason_inappropriate_text: 'Ce message est offensant, vulgaire, ou ne respecte pas les <a>règles de la communauté</a>.'

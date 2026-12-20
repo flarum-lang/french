@@ -6,11 +6,14 @@ ianm-html-head:
   admin:
     create_button: Créer
     help:
-      cache: 'Le code HTML généré est mis en cache lors l''enregistrement. Les modifications prennent effet immédiatement sans qu''il soit nécessaire de vider l''intégralité du cache du site.'
+      cache: 'Le code HTML est généré et mis en cache lorsque vous enregistrez ; ainsi, les modifications n''entraînent aucune requête supplémentaire à la base de données lors du chargement des pages. Les modifications s''appliquent immédiatement, sans qu''il soit nécessaire de vider le cache du forum.'
+      cache_title: 'Mise en cache'
       intro: 'Ajoutez des balises personnalisées à insérer dans le code HTML de votre forum. Les éléments sont mis en cache et fournis de manière efficace — aucune requête de base de données n''est effectuée lors du chargement de la page.'
       location: 'Les éléments peuvent être injectés dans la balise head ou avant la balise de fermeture body.'
-      pages: 'Chaque élément peut concerner le frontend du forum, le panneau d''administration, ou les deux.'
-      preconnect: 'Les balises de lien et de script pointant vers des sources externes, génèrent automatiquement des indications « preconnect » et « dns-prefetch », ce qui permet d''établir la connexion avant même que le navigateur n''en ait besoin.'
+      pages: 'Chaque élément peut être ajouté au forum, le panneau d''administration, ou les deux.'
+      pages_title: 'Forum et panneau d''administration'
+      preconnect: 'Les liens et les scripts provenant d''autres domaines reçoivent automatiquement des indications « preconnect » et « dns-prefetch », ce qui permet au navigateur de s''y connecter avant d''en avoir besoin. Chaque domaine reçoit un ensemble d''indications, placé dans le corps de la page, quel que soit le nombre d''éléments qui l''utilisent. Pour contrôler vous-même les indications d''un domaine, ajoutez votre propre balise « preconnect » ou « dns-prefetch » pour celui-ci : les indications automatiques seront alors ignorées.'
+      preconnect_title: 'Indications sur les ressources'
     modal:
       create_title: 'Créer un élément d''en-tête'
       description_help: 'Un libellé pour votre propre référence — non injecté dans la page.'
@@ -51,7 +54,7 @@ ianm-html-head:
       preview_label: Prévisualiser
       raw:
         content_label: HTML
-        help_text: 'Saisissez du code HTML brut. Des indications « preconnect » sont générées automatiquement pour tous les liens inter-origines ou balises de script détectés ici. L''ordre de tri et l''activation/désactivation fonctionnent normalement, mais les fonctionnalités spécifiques à certains types (fetchpriority, defer, etc.) ne sont pas disponibles — utilisez un type structuré si vous en avez besoin.'
+        help_text: 'Saisissez du code HTML brut. Les liens et scripts provenant d''autres domaines reçoivent automatiquement des indications de préconnexion. L''ordre de tri et l''activation/désactivation fonctionnent normalement, mais les fonctionnalités spécifiques à certains types (fetchpriority, defer, etc.) ne sont pas disponibles — utilisez un type structuré si vous en avez besoin.'
       save_button: Enregistrer
       script:
         async_help: 'Le script s''exécute dès son téléchargement, sans tenir compte de l''ordre. Idéal pour les scripts autonomes, tels que les scripts d''analyse.'
@@ -77,6 +80,13 @@ ianm-html-head:
         script: Script
         style: Style
       type_label: Type
+    sections:
+      foot:
+        description: 'Ajouté à la fin dans le corps de la page, après le contenu de la page. Idéal pour les scripts qui peuvent attendre, ainsi que pour le code de publicités ou de widgets qui inclut son propre code HTML.'
+        label: 'Pied de page'
+      head:
+        description: 'Ajouté dans le corps de la page, avant l''affichage de la page. Idéal pour les balises méta, les styles et les scripts qui doivent s''exécuter dès le début. Le code HTML qui affiche un élément sur la page, comme un <div>, doit figurer dans le pied de page.'
+        label: En-tête
     table:
       active_label: Actif
       delete_button: Supprimer
@@ -84,8 +94,11 @@ ianm-html-head:
       description_label: Description
       drag_handle: 'Glisser pour réorganiser'
       edit_button: Modifier
-      empty_text: 'Aucun élément pour le moment. Cliquez sur « Créer » pour ajouter votre premier élément principal.'
+      empty_text: 'Aucun élément ici pour le moment.'
       header_label: En-tête
       location_label: Emplacement
       pages_label: Pages
       type_label: Type
+    tabs:
+      help: 'Comment cela fonctionne'
+      items: Objets

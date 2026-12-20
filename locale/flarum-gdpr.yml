@@ -104,6 +104,7 @@ flarum-gdpr:
     delete_user:
       delete_button: Effacer
       modal_delete_button: 'Effacer en utilisant l''action par défaut'
+      no_method_enabled: 'Aucune méthode d''effacement n''est activée.'
       text: "Êtes-vous sûr de vouloir effacer le compte de {username} ?\n\nCette action est irréversible.\n"
       title: 'Effacer le compte de {username}'
     erasure_request_confirmed: 'Vous avez confirmé votre demande d''effacement de compte. Une action sera entreprise dans les 30 jours comme l''exige le RGPD.'
@@ -117,11 +118,14 @@ flarum-gdpr:
       export-ready: 'Votre exportation de données concernant {username} est maintenant prête à être téléchargée.'
     process_erasure:
       anonymization_button: 'Anonymiser l''utilisateur'
+      auto_processing_failed: 'Le traitement automatique a échoué après plusieurs tentatives et nécessite une intervention manuelle.'
       comments_label: 'Commentaires (facultatif)'
       confirm: 'Êtes-vous sûr de vouloir effacer le compte de {name} en mode {mode} ?'
       confirmed_at: 'Confirmé : {date}'
       deletion_button: 'Supprimer l''utilisateur'
       eligible_at: 'Éligible au traitement automatique : {date}'
+      kept_anonymization: '{username} a choisi d''anonymiser l''utilisateur, mais l''opération a échoué. Le traitement automatique utilisera à nouveau cette méthode.'
+      kept_deletion: '{username} a choisi de supprimer l''utilisateur, mais l''opération a échoué. Le traitement automatique utilisera à nouveau cette méthode.'
       requested_at: 'Demandé : {date}'
       text: '{name} a demandé l''effacement de son compte.'
       title: 'Traiter la demande d''effacement'
@@ -133,6 +137,7 @@ flarum-gdpr:
       request_button: 'Demander un effacement'
       status:
         awaiting_user_confirmation: "Vous devriez recevoir un courriel confirmant votre demande d'effacement du compte.\n"
+        processing: "Votre demande d'effacement de compte est en cours de traitement.\n"
         user_confirmed: "Vous avez confirmé votre demande d'effacement du compte. Une action sera entreprise dans les 30 jours comme l'exige le RGPD.\n"
       text: 'Une fois la demande reçue et confirmée, un administrateur l''examinera dans les 30 jours comme l''exige le RGPD.'
       title: 'Demander l''effacement du compte'

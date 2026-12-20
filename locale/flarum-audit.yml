@@ -123,6 +123,7 @@ flarum-audit:
       setting_changed: 'A modifié le paramètre {key}'
       setting_changed_with_values: 'A modifié le paramètre {key}, {old_value} par {new_value}'
       settings_reset: 'A réinitialisé les paramètres {keys} pour {extension}'
+      unknownPostUser: 'un utilisateur inconnu'
       user:
         activated: 'A activé manuellement le compte de {username}'
         activated_with_email: 'A activé le compte de {username} par lien de confirmation'
