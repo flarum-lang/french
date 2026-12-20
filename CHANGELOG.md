@@ -36,7 +36,7 @@ CHANGELOG
 * [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 100% complete)
 * [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (1 added, 100% complete)
 * [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (15 added, 1 changed, 100% complete)
-* [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (1 added, 94% complete)
+* [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (6 added, 100% complete)
 * [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (1 added, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (1 added, 100% complete)
 * [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (2 changed, 100% complete)
