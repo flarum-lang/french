@@ -81,7 +81,12 @@ fof-geoip:
       test_status_label: 'Statut :'
       test_timestamp_label: 'Horodatage :'
       testing: 'Test en cours…'
-      tile_url_label: 'Modèle d''URL de tuiles de carte'
+      tile_attribution_help: 'Saisissez en texte brut le crédit requis par votre fournisseur de tuiles. Maps crédite également OpenStreetMap pour le géocodage.'
+      tile_attribution_invalid: 'Saisissez l’attribution des tuiles cartographiques en texte brut.'
+      tile_attribution_label: 'Attribution des tuiles cartographiques'
+      tile_url_help: 'Utilisez une URL publique de tuiles raster ou un chemin d''accès sur ce site, tel que <code>{example}</code>. Laissez ce champ vide pour utiliser OpenStreetMap. Les personnes ayant accès aux informations d''adresse IP peuvent voir cette URL et toute clé qu''elle contient.'
+      tile_url_invalid: 'Saisissez une URL de tuiles HTTP(S) ou un chemin d''accès commençant par « / », en utilisant les paramètres fictifs pour les coordonnées indiqués dans l''exemple.'
+      tile_url_label: 'Modèle d''URL de tuiles cartographiques'
   forum:
     alerts:
       ip_copied: 'Adresse IP copiée'
