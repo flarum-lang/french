@@ -81,6 +81,7 @@ fof-geoip:
       test_status_label: 'Statut :'
       test_timestamp_label: 'Horodatage :'
       testing: 'Test en cours…'
+      tile_url_label: 'Modèle d''URL de tuiles de carte'
   forum:
     alerts:
       ip_copied: 'Adresse IP copiée'

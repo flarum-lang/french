@@ -12,7 +12,9 @@ fof-default-user-preferences:
   admin:
     settings:
       draftAutosaveEnable: 'Activer l''enregistrement automatique des brouillons par défaut'
+      draftAutosaveEnable-help: 'Lorsque cette option est activée, les brouillons des nouveaux utilisateurs sont enregistrés automatiquement pendant qu''ils écrivent. Les utilisateurs peuvent modifier ce paramètre dans leurs paramètres.'
       draftAutosaveInterval: 'Intervalle de l''enregistrement automatique par défaut (en secondes)'
+      draftAutosaveInterval-help: 'Fréquence, en secondes, à laquelle le brouillon d''un nouvel utilisateur est enregistré lorsque l''enregistrement automatique est activé. Les utilisateurs peuvent modifier cela dans leurs paramètres.'
 fof-drafts:
   admin:
     permissions:
@@ -25,13 +27,21 @@ fof-drafts:
       title: 'Drafts de FoF'
   api:
     empty_draft_message: 'Il n''y a encore rien à enregistrer dans ce brouillon.'
+    scheduled_in_past_error: 'Un brouillon ne peut pas être programmé dans le passé.'
   console:
+    cannot_reply_error: 'Brouillon ignoré : vous ne pouvez plus répondre à cette discussion.'
+    cannot_schedule_error: 'Brouillon ignoré : vous n''avez plus l''autorisation de programmer des brouillons.'
+    cannot_start_discussion_error: 'Brouillon ignoré : vous n''avez pas l''autorisation de démarrer des discussions.'
     no_title_error: 'Brouillon non enregistré : le titre de la discussion est manquant.'
+    not_found_error: 'Brouillon ignoré : un élément auquel il fait référence, comme une étiquette, n''existe plus.'
+    permission_denied_error: 'Brouillon ignoré : vous n''avez pas l''autorisation de le publier.'
+    publish_failed_error: 'Brouillon ignoré : il n''a pas pu être publié.'
     scheduled_drafts_disabled: 'Les brouillons planifiés sont actuellement désactivés dans les paramètres.'
   forum:
     composer:
       discard_empty_draft_alert: 'Abandonner le brouillon vide ?'
       exit_alert: 'Ignorer les modifications apportées au brouillon ?'
+      keep_empty_draft_button: 'Conserver le brouillon'
       saved: 'Enregistré !'
       saving: Enregistrement...
       title: 'Enregistrer le brouillon'
@@ -46,14 +56,20 @@ fof-drafts:
       scheduled_icon_tooltip_formatter: 'L [à] LT'
       title: Brouillons
       tooltip: '=> fof-drafts.forum.dropdown.title'
+    reply_draft_preview:
+      cannot_reply: 'Vous ne pouvez plus répondre à cette discussion. Vous pouvez toujours copier votre brouillon ci-dessous.'
+      content_label: 'Texte du brouillon'
+      discussion_unavailable: 'La discussion d''origine est indisponible. Vous pouvez toujours copier votre brouillon ci-dessous.'
+      title: 'Réponse enregistrée'
     schedule_draft_modal:
       no_title_error: 'Un titre de discussion est requis avant de planifier.'
       reschedule_button: Re-planifier
+      reschedule_hint: 'Reprogrammez-le pour réessayer.'
       schedule_button: Planifier
       schedule_time_preview: 'Ce brouillon sera automatiquement publié le <b>{datetime}</b>.'
       schedule_time_preview_formatter: LLLL
       schedule_time_preview_invalid: 'Date et/ou heure non valides'
-      scheduled_error: 'Impossible de programmer le brouillon : {error}.'
+      scheduled_error: 'Impossible de programmer le brouillon : {error}'
       scheduled_text: 'Actuellement planifié pour être publié le {datetime}.'
       text: 'Planifiez votre brouillon pour qu''il soit automatiquement publié à une date ultérieure !'
       title: '=> fof-drafts.ref.schedule_draft'
