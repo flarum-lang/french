@@ -2,6 +2,28 @@ CHANGELOG
 =========
 
 
+5.0.24 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (100% complete)
+* [`kbexit/clipboard`](https://linkrobins.com/Karl/flarum-clipboard.git) (100% complete)
+* [`kbexit/countdown-widget`](https://linkrobins.com/Karl/flarum-countdown-widget.git) (100% complete)
+* [`kbexit/font-sizer`](https://linkrobins.com/Karl/flarum-font-sizer.git) (100% complete)
+* [`kbexit/html-widget`](https://linkrobins.com/Karl/flarum-html-widget.git) (100% complete)
+* [`kbexit/markdown-widget`](https://linkrobins.com/Karl/flarum-markdown-widget.git) (100% complete)
+* [`kbexit/op`](https://linkrobins.com/Karl/flarum-op.git) (100% complete)
+* [`kbexit/referral`](https://linkrobins.com/Karl/flarum-referral.git) (100% complete)
+* [`kbexit/shoutbox`](https://linkrobins.com/Karl/flarum-shoutbox.git) (100% complete)
+* [`kbexit/support`](https://linkrobins.com/Karl/flarum-support.git) (79% complete)
+* [`kbexit/toc`](https://linkrobins.com/Karl/flarum-toc.git) (100% complete)
+* [`kbexit/warble`](https://linkrobins.com/Karl/flarum-warble.git) (100% complete)
+
+
+All changes: [5.0.23...5.0.24](https://github.com/flarum-lang/french/compare/5.0.23...5.0.24).
+
+
 5.0.23 (2026-12-17)
 -------------------
 
