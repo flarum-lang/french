@@ -5,6 +5,11 @@ CHANGELOG
 5.0.24 (XXXX-XX-XX)
 -------------------
 
+**General changes**:
+
+* Updated validation translations (1 added).
+
+
 **Added support for new extensions**:
 
 * [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (100% complete)
@@ -19,6 +24,22 @@ CHANGELOG
 * [`kbexit/support`](https://linkrobins.com/Karl/flarum-support.git) (79% complete)
 * [`kbexit/toc`](https://linkrobins.com/Karl/flarum-toc.git) (100% complete)
 * [`kbexit/warble`](https://linkrobins.com/Karl/flarum-warble.git) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 100% complete)
+* [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (3 added, 1 changed, 99% complete)
+* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 100% complete)
+* [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (1 added, 100% complete)
+* [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (1 added, 100% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (1 added, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (2 changed, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 added, 1 changed, 100% complete)
+* [`ianm/html-head`](https://github.com/imorland/html-head) (9 added, 5 changed, 100% complete)
 
 
 All changes: [5.0.23...5.0.24](https://github.com/flarum-lang/french/compare/5.0.23...5.0.24).
