@@ -42,11 +42,16 @@ CHANGELOG
 * [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (1 added, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (1 added, 100% complete)
 * [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (5 changed, 100% complete)
-* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (10 added, 2 changed, 65% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (22 added, 2 changed, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 added, 1 changed, 100% complete)
 * [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (7 added, 100% complete)
 * [`ianm/html-head`](https://github.com/imorland/html-head) (9 added, 5 changed, 100% complete)
 * [`ianm/syndication`](https://github.com/imorland/syndication) (2 added, 100% complete)
+
+
+**Removed support for outdated extensions**:
+
+* [`datlechin/flarum-simple-tour-guide`](https://github.com/datlechin/flarum-simple-tour-guide)
 
 
 All changes: [5.0.23...5.0.24](https://github.com/flarum-lang/french/compare/5.0.23...5.0.24).
