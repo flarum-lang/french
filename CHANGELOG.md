@@ -28,10 +28,12 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 1 changed, 100% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
-* [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 100% complete)
-* [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 2 changed, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 2 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (4 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (1 added, 100% complete)
 * [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (4 added, 3 changed, 100% complete)
 * [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 100% complete)
 * [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (1 added, 100% complete)
@@ -39,9 +41,12 @@ CHANGELOG
 * [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (6 added, 100% complete)
 * [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (1 added, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (1 added, 100% complete)
-* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (2 changed, 37% complete)
+* [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (5 changed, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (10 added, 2 changed, 65% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 added, 1 changed, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (7 added, 100% complete)
 * [`ianm/html-head`](https://github.com/imorland/html-head) (9 added, 5 changed, 100% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (2 added, 100% complete)
 
 
 All changes: [5.0.23...5.0.24](https://github.com/flarum-lang/french/compare/5.0.23...5.0.24).
