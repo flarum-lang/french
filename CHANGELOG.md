@@ -39,7 +39,7 @@ CHANGELOG
 * [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (6 added, 100% complete)
 * [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (1 added, 100% complete)
 * [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (1 added, 100% complete)
-* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (2 changed, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (2 changed, 37% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 added, 1 changed, 100% complete)
 * [`ianm/html-head`](https://github.com/imorland/html-head) (9 added, 5 changed, 100% complete)
 
