@@ -49,11 +49,6 @@ CHANGELOG
 * [`ianm/syndication`](https://github.com/imorland/syndication) (2 added, 100% complete)
 
 
-**Removed support for outdated extensions**:
-
-* [`datlechin/flarum-simple-tour-guide`](https://github.com/datlechin/flarum-simple-tour-guide)
-
-
 All changes: [5.0.23...5.0.24](https://github.com/flarum-lang/french/compare/5.0.23...5.0.24).
 
 
