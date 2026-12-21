@@ -72,6 +72,7 @@ flarum-tags:
       settings_heading: Paramètres
   api:
     cannot_change_is_primary_message: 'Pour définir une étiquette comme principale ou secondaire, il suffit de modifier l''ordre des étiquettes.'
+    parent_must_be_primary_message: 'Le parent doit être une étiquette principale qui n''est pas elle-même un enfant.'
   forum:
     all_tags:
       meta_description_text: 'Toutes les étiquettes'

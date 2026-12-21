@@ -6,6 +6,9 @@ ianm-syndication:
   admin:
     settings:
       entries-count: 'Combien d''entrées par flux ?'
+      entry-images:
+        help: 'Ajoute la première image de chaque message au flux sous forme de champ distinct (Media RSS, et un lien d''enclosure dans Atom), pour les lecteurs de flux et les outils d''automatisation tels que Zapier ou IFTTT qui affichent ou publient une image avec chaque élément.'
+        label: 'Images d''entrée'
       forum-icons:
         help: 'Affiche des icônes dans « Toutes les discussions », « Balises » et « Discussions » pour autoriser un accès facile aux flux.'
         label: 'Afficher les liens vers les flux Atom/RSS sur le forum'

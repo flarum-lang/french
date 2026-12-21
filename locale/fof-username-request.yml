@@ -15,15 +15,18 @@ flarum-audit:
         nickname_request_approved: 'A approuvé la demande de modification de pseudonyme de {username} de {old_nickname} en {new_nickname}'
         nickname_request_rejected: 'A refusé la demande de modification de pseudonyme de {username}'
         nickname_requested: 'A demandé un nouveau pseudonyme {new_nickname} pour l''utilisateur {username}'
+        username_history_cleared: 'A effacé l''historique des noms de {username}'
         username_request_approved: 'A approuvé la demande de modification du nom d''utilisateur de {username} de {old_username} en {new_username}'
         username_request_rejected: 'A refusé la demande de modification du nom d''utilisateur de {username}'
         username_requested: 'A demandé un nouveau nom d''utilisateur {new_username} pour l''utilisateur {username}'
 fof-username-request:
   admin:
     permissions:
+      clear_history: 'Effacer l''historique des noms'
       moderate_requests: 'Approuver les demandes de changement de nom d''utilisateur/pseudonyme'
       request_nickname: 'Demander une modification de pseudonyme'
       request_username: 'Demander une modification de nom d''utilisateur'
+      view_history: 'Afficher l''historique des noms'
   email:
     body:
       approved: "Votre demande de modification du nom d'utilisateur en « {new_username} » a été approuvée par {actor_display_name}.\n\nVous pouvez dès à présent vous connecter avec votre nouveau nom d'utilisateur : {login_url}\n"
@@ -52,6 +55,7 @@ fof-username-request:
         dismiss_button: '=> core.ref.okay'
         submit_button: 'Envoyer la demande'
         title: 'Demander une modification de pseudonyme'
+        unchanged_message: 'C''est déjà votre pseudonyme. Saisissez-en un nouveau pour demander une modification.'
       results:
         approved: 'Votre demande de modification de pseudonyme a été approuvée'
         dismiss_button: '=> core.ref.okay'
@@ -73,6 +77,8 @@ fof-username-request:
       nickname_request_button: 'Modifier le pseudonyme'
       username_request_button: 'Modifier le nom d''utilisateur'
     user:
+      clear_history_button: 'Effacer l''historique'
+      clear_history_confirmation: 'Effacer l''historique des noms de {username} ? Cette action est irréversible.'
       name_history_link: 'Historique des noms'
     username_modals:
       action:
@@ -93,6 +99,7 @@ fof-username-request:
         dismiss_button: '=> core.ref.okay'
         submit_button: 'Envoyer la demande'
         title: 'Demander une modification de nom d''utilisateur'
+        unchanged_message: 'C’est déjà votre nom d’utilisateur. Saisissez-en un nouveau pour demander une modification.'
       results:
         approved: 'Votre demande de modification de nom d''utilisateur a été approuvée'
         dismiss_button: '=> core.ref.okay'

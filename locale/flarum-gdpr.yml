@@ -32,7 +32,7 @@ flarum-gdpr:
       user_table_data:
         column: Colonne
         extension: Extension
-        help_text: "Dans la plupart des cas, toutes les colonnes ajoutées à la table <code>user</code> seront traitées automatiquement, tant pour l'exportation des données que pour l'effacement.\nIl existe cependant quelques cas particuliers qui sont énumérés ci-dessous.\n"
+        help_text: "Les colonnes ajoutées à la table <code>user</code> sont exportées automatiquement, et les colonnes pouvant prendre la valeur NULL sont automatiquement vidées lorsqu'un utilisateur est anonymisé.\nLes colonnes ne pouvant pas prendre la valeur NULL conservent leur valeur lorsqu'un utilisateur est anonymisé ; par conséquent, une extension qui stocke des données personnelles dans l'une d'entre elles doit les anonymiser en utilisant son propre type de données.\nIl existe toutefois certains cas particuliers, qui sont énumérés ci-dessous.\n"
         'no': Non
         not_yet_implemented: 'Pas encore mis en œuvre'
         nullable: Nullable
@@ -171,7 +171,7 @@ flarum-gdpr:
         delete_description: 'Supprime tous les jetons créés par l''utilisateur.'
         export_description: 'Exporte tous les jetons créés par l''utilisateur. Les données sont limitées à la date de création et au type de jeton.'
       user:
-        anonymize_description: 'Définit toutes les colonnes de la table des utilisateurs comme nulles. Les colonnes non annulables prennent leurs valeurs par défaut ou des valeurs spéciales. Le mot de passe est modifié, les préférences sont définies par défaut et tous les groupes sont supprimés.'
+        anonymize_description: 'Définit à « null » toutes les colonnes acceptant « null » de la table utilisateur. Le nom d''utilisateur et le courriel sont remplacés, le mot de passe est modifié, les paramètres sont réinitialisées à leurs valeurs par défaut, les indicateurs de date d''inscription et d''avatar sont réinitialisés et tous les groupes sont supprimés. Les autres colonnes n''acceptant pas la valeur « null », telles que le nombre de messages et les colonnes ajoutées par des extensions, conservent leur valeur.'
         delete_description: 'Supprime l''utilisateur de la base de données.'
         export_description: 'Exporte les données de la table des utilisateurs. Concerne toutes les colonnes à l''exception de l''identifiant et du mot de passe.'
     request_data:

@@ -42,8 +42,8 @@ fof-pwa:
         debug_text: 'Cela enregistrera les informations sur les notifications dans « stockage/journaux ». Il doit généralement être désactivé pour éviter de remplir inutilement les journaux.'
         heading: Maintenance
         reset_vapid_button: 'Réinitialiser les clés VAPID'
-        reset_vapid_confirm: 'La réinitialisation des clés VAPID supprimera tous les abonnements utilisant les clés existantes, de sorte que les utilisateurs ne recevront aucune notification avant leur prochaine visite sur votre site. Cela ne doit être fait que lors de la configuration des notifications push pour la première fois, ou si les notifications push ne fonctionnent pas du tout et qu''il y a un avertissement concernant les clés VAPID manquantes ci-dessus.'
-        reset_vapid_success: 'Les clés VAPID ont été réinitialisées avec succès. {count} abonnements ont été réinitialisés. Veuillez recharger la page pour voir un rapport de contrôle d''état mis à jour.'
+        reset_vapid_confirm: 'La réinitialisation des clés VAPID supprimera tous les abonnements utilisant les clés existantes, de sorte que les utilisateurs ne recevront aucune notification avant leur prochaine visite sur votre site. Cela ne doit être fait que lors de la configuration des notifications push pour la première fois, ou si les notifications push ne fonctionnent pas du tout et que la section « Statut » de l''onglet « Application » signale l''absence de clés VAPID.'
+        reset_vapid_success: 'Les clés VAPID ont été réinitialisées avec succès. {count} abonnements ont été réinitialisés. Le statut affiché dans l''onglet « Application » sera vérifié à nouveau lorsque vous l''ouvrirez.'
         reset_vapid_text: 'Cela régénérera les clés VAPID et supprimera tous les abonnements existants à l''aide des clés VAPID actuelles.'
       other:
         display_label: 'Mode d''affichage'
@@ -99,9 +99,9 @@ fof-pwa:
       check_failed: 'Les vérifications d''état n''ont pas pu être chargées. Actualisez la page pour réessayer.'
       config_no_https: 'L’URL dans votre fichier config.php n’utilise pas HTTPS. HTTPS est nécessaire pour que les applications web progressives puissent fonctionner.'
       key_gen_failed: 'La génération des clés nécessaires aux notifications poussées a échouée. Le message d''erreur complet est : {error}'
-      no_logo: 'Vous devez transférer au moins un logo, d''une taille minimale de 144x144 pixels, pour que l''application web progressive puisse être installée.'
-      no_name: 'Vous devez fournir un nom complet pour que votre application fonctionne.'
-      no_vapid_keys: 'Aucune clé VAPID trouvée. Celles-ci sont requises pour l''envoi des notifications push. Vous pouvez réinitialiser les clés VAPID ci-dessous.'
+      no_logo: 'Transférez une icône d''application sur la page « Apparence » pour que l''application PWA puisse être installée.'
+      no_name: 'Définissez un titre pour le forum sur la page « Essentiels ». L''application l''utilise comme nom.'
+      no_vapid_keys: 'Aucune clé VAPID trouvée. Celles-ci sont requises pour l''envoi des notifications push. Vous pouvez les réinitialiser dans l''onglet « Notifications push ».'
       possible_https_disabled: 'Votre site n’est peut-être pas exécuté en HTTPS. Vider votre cache (page du tableau de bord d''administration => bouton Outils) peut aider. Si tel est le cas, ignorez ce message. Si ce n’est pas le cas, gardez à l’esprit que HTTPS est nécessaire pour que les applications web progressives puissent fonctionner.'
       success: 'Aucun problème potentiel trouvé !'
       suggest_gmp: 'L’extension PHP gmp ne semble pas être activée sur votre serveur. Elle n’est pas absolument nécessaire, mais peut améliorer les performances et est recommandée. Certains hébergements partagés peuvent ne pas supporter cette fonctionnalité.'

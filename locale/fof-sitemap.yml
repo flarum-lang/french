@@ -4,6 +4,12 @@
 
 fof-sitemap:
   admin:
+    sections:
+      build: 'Création du plan du site'
+      hints: 'Indications facultatives'
+      performance: Performance
+      profiles: 'Profils utilisateurs'
+      tags: Étiquettes
     settings:
       advanced_options_label: 'Options avancées'
       build_button: 'Reconstruire maintenant les plans du site'
@@ -24,6 +30,11 @@ fof-sitemap:
       include_priority: 'Inclure les valeurs de priorité dans le plan du site'
       include_priority_help: 'Indication facultative, désactivée par défaut. Google ignore les valeurs de priorité.'
       last_build_time: 'Dernière heure de compilation'
+      listed:
+        exclude_users: 'Ne pas inclure les profils utilisateurs'
+        exclude_users_help: 'Les profils ne sont pas inclus dans le plan du site, et le fichier robots.txt demande aux moteurs de recherche de ne pas les explorer.'
+        heading: 'Ce qui est listé'
+        user_minimum: 'Nombre minimum de commentaires requis pour qu''un profil apparaisse dans la liste'
       mode_help: 'Il est essentiel de sélectionner le mode approprié à la taille de votre forum.'
       mode_help_large: '50 000 est la limite technique pour les fichiers de plan de site. Si vous avez plus d''entrées à stocker, utilisez l''option suivante !'
       mode_help_multi: 'Idéal pour les gros forums, à partir de 10 000 éléments. Des fichiers de plan de site compressés en plusieurs parties seront générés et stockés dans le dossier /public'
@@ -49,3 +60,5 @@ fof-sitemap:
           comments:
             minimum_item_threshold_help: 'Le nombre minimum de commentaires ou de messages qu''un utilisateur doit publier pour que son profil apparaisse dans le plan du site.'
             minimum_item_threshold_label: 'Utilisateur : nombre minimum de commentaires ou de messages'
+    tabs:
+      advanced: Avancé

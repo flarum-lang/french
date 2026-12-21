@@ -19,7 +19,7 @@ flarum-mentions:
         label: 'Format de mention'
     settings:
       allow_username_format_label: 'Autoriser le format de mention du nom d''utilisateur (@utilisateur)'
-      allow_username_format_text: "Le format actuel des mentions d'utilisateur est @\"Nom d'affichage\"#Identifiant.\nCe paramètre permet d'utiliser l'ancien format @\"Nom d'utilisateur\" qui sera néanmoins converti au nouveau format lors de l'enregistrement.\n"
+      allow_username_format_text: "Le format actuel des mentions d'utilisateur est @\"Nom d'affichage\"#Identifiant.\nCe paramètre permet d'utiliser l'ancien format @\"Nom d'utilisateur\" qui sera néanmoins converti au nouveau format lors de l'enregistrement.\nLa sélection d'une suggestion insère toujours le format actuel.\n"
   email:
     group_mentioned:
       html:
@@ -44,7 +44,7 @@ flarum-mentions:
       mention_tooltip: 'Mentionner un utilisateur, un groupe ou un message'
       reply_to_post_text: 'Répondre à #{number}'
     group_mention:
-      deleted_text: '[groupe inconnu]'
+      deleted_text: '[indisponible]'
     mentioned_by:
       load_more_button: '=> core.ref.load_more'
       title: 'Réponses à ce message'
