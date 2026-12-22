@@ -14,7 +14,7 @@ fof-seo:
         review_prompt: 'Il est temps de revoir vos paramètres SEO !'
     header:
       health_check: 'Bilan de santé'
-      search_engines_info: 'Informations sur les moteurs de recherche'
+      search_engines_info: 'Moteurs de recherche'
       seo_settings: 'Paramètres SEO'
       setup_ssl: 'Configurer SSL'
       sitemap_info: 'Informations sur le plan du site'
@@ -70,8 +70,11 @@ fof-seo:
             reason: 'Vous devrez vérifier ceci pour valider.'
           sitemap:
             button: 'En savoir plus sur la création d''un plan du site'
+            button_enable: 'Ouvrir FoF Sitemap'
             label: 'Vérifie si votre forum dispose d''un plan du site'
             reason: 'Il est fortement recommandé d''installer l''extension « FriendsOfFlarum Sitemap » !'
+            reason_disabled: 'FoF Sitemap est installé mais n''est pas activé. Activez-le pour fournir aux moteurs de recherche un plan du site et un fichier robots.txt.'
+            reason_missing: 'FoF SEO ne les génère pas automatiquement. Installez <a>FoF Sitemap</a> avec <code>composer require fof/sitemap</code>, puis activez-le dans « Extensions ».'
           social_media:
             button: 'Mettre à jour l''image'
             label: 'Configurer une image pour les réseaux sociaux'
@@ -89,21 +92,25 @@ fof-seo:
           status: Statut
           technique: Technique
       search_engines:
+        bing: 'Dans {link}, ajoutez votre forum (vous pouvez l''importer depuis Google Search Console), puis soumettez votre plan du site. Yahoo affiche les résultats de Bing, cela couvre donc également Yahoo.'
         bing_heading: 'Ajoutez votre site web aux résultats de recherche Bing'
         bing_sitemap: 'N''oubliez pas de configurer l''URL de votre plan du site. Une fois votre site web vérifié, tout est prêt et Bing va maintenant l''indexer.'
         bing_visit: 'Si vous souhaitez ajouter votre site web aux résultats de recherche Bing, rendez-vous sur {link} et suivez les étapes indiquées. Tous les champs ne sont pas obligatoires.'
         confirm_button: 'J''ai lu'
+        google: 'Dans {link}, ajoutez votre forum en tant que propriété et vérifiez que vous en êtes le propriétaire, puis soumettez votre plan du site sur la page <b>Plans du site</b>.'
         google_heading: 'Ajoutez votre site web aux résultats de recherche Google'
         google_sitemap: 'Lorsque vous aurez terminé votre inscription à Google Search Console, rendez-vous sur la page <b>Plans du site</b>. Transmettez votre <b>sitemap.xml</b> à Google. Assurez-vous que Google peut explorer votre plan du site et qu''il continuera à le faire.'
         google_visit: 'Si vous souhaitez ajouter votre site web aux résultats de recherche Google, rendez-vous sur {link}. Vous devrez ajouter votre site web et confirmer que vous êtes bien le propriétaire du nom de domaine associé.'
         google_www: 'Lorsque vous saisissez votre nom de domaine, vous devez vous poser la question suivante : souhaitez-vous utiliser le sous-domaine « www » dans les résultats de recherche ? Vous ne pourrez <strong>pas</strong> modifier ce paramètre ultérieurement. Enregistrer votre nom de domaine plusieurs fois dans Google Search Console n''améliorera pas votre classement.'
-        heading: 'Soumettez votre site web aux moteurs de recherche'
+        heading: 'Soumettez votre forum aux moteurs de recherche'
         intro: 'Il est recommandé de signaler l''existence de votre site aux moteurs de recherche. Cette page vous guidera pour y parvenir avec succès.'
+        sitemap_disabled: 'Vous n''avez pas encore de plan du site. Installez d''abord FoF Sitemap, comme l''explique le <a>bilan de santé</a>, puis soumettez votre forum ici.'
         sitemap_missing: 'Vous n''avez pas encore de plan du site. Installez d''abord FoF Sitemap, comme l''explique le <a>bilan de santé</a>, puis soumettez votre forum ici.'
         sitemap_tip: 'Il est recommandé de disposer d''un plan du site avant de suivre ce guide. Si vous n''avez pas encore un plan du site, <a>cliquez ici pour en savoir plus à ce sujet</a>.'
         sitemap_url: 'Votre plan du site se trouve à l''adresse {url}. Soumettez cette adresse dans chacun de ces services :'
         yahoo_body: 'Si vous souhaitez ajouter votre site web aux résultats de recherche Yahoo, veuillez finaliser votre inscription aux résultats de recherche Bing. Yahoo utilisera ces données.'
         yahoo_heading: 'Ajoutez votre site web aux résultats de recherche Yahoo'
+        yandex: 'Dans {link}, ajoutez votre forum et validez-le, puis soumettez votre plan de site.'
         yandex_heading: 'Ajoutez votre site web aux résultats de recherche Yandex'
         yandex_sitemap: 'N''oubliez pas de configurer le plan du site dans Yandex.Webmaster.'
         yandex_visit: 'Si vous souhaitez ajouter votre site web aux résultats de recherche Yandex, rendez-vous sur {link} et suivez les étapes indiquées.'
@@ -160,7 +167,7 @@ fof-seo:
         remove: 'Supprimer {domain}'
       indexing:
         heading: 'Contrôles de l''indexation'
-        profiles_help: 'Lorsque cette option est activée, les pages de profil utilisateur émettent une balise meta « noindex » afin qu''elles n''apparaissent pas dans les résultats de recherche. Les liens présents sur la page sont toutefois suivis, ce qui permet aux robots d''indexation d''accéder au contenu vers lequel ils renvoient.'
+        profiles_help: 'Lorsque cette option est activée, les pages de profil utilisateur génèrent une balise méta « noindex » afin qu''elles n''apparaissent pas dans les résultats de recherche. Les autres directives robots sont préservées, y compris tout paramètre « nofollow ». Avec FoF Sitemap activé, les profils sont également exclus du plan du site, et son fichier robots.txt cesse de les bloquer, ce qui permet aux moteurs de recherche de prendre en compte la balise « noindex ».'
         profiles_label: 'Désindexer les pages de profil'
         tags_button: 'Sélectionnez les étiquettes'
         tags_help: 'Les discussions dans les étiquettes sélectionnées (ainsi que les pages de ces étiquettes) seront exclues des résultats de recherche grâce à la balise meta « noindex ». Les liens continuent toutefois d''être suivis. La sélection d''une étiquette parente couvre également ses étiquettes enfants.'
@@ -168,7 +175,7 @@ fof-seo:
         tags_none_selected: 'Aucune étiquette n''est exclue de l''indexation.'
       info:
         maintain: 'Vérifiez tous vos paramètres lors de la première configuration de cette extension. Maintenez-les à jour pour obtenir les meilleurs résultats de recherche.'
-        overview: 'Cette page contient d''autres paramètres issus de l''espace d''administration. Il est toutefois utile d''avoir une bonne vue d''ensemble de ces paramètres. N''oubliez pas d''effectuer la vérification SEO.'
+        overview: 'La description du forum est identique à celle de la page « Essentiels ».'
       keywords:
         comma_note: 'Remarque : les mots-clés doivent être séparés par une virgule.'
         example: 'Exemple : flarum, développement web, forum, pommes, sécurité'
@@ -185,8 +192,8 @@ fof-seo:
         help_dofollow: 'Ce paramètre vous permet d''ajouter des domaines à la liste « do-follow ». Par exemple, vous pouvez ajouter <i>flarum.org</i> pour vous assurer que les liens vers ce site web ne se voient pas attribuer l''attribut « nofollow ».'
       social_media_image:
         heading: 'Image destinée aux réseaux sociaux'
-        help_size: 'Une image carrée est attendue. La taille recommandée est de 1200 × 1200 pixels. Sinon, veuillez utiliser une image en format paysage ; la taille recommandée est de 1200 × 630 pixels.'
-        help_usage: 'Cette image sera utilisée sur les réseaux sociaux lorsqu''un utilisateur partagera une page de votre site web (Facebook, X (anciennement Twitter), Reddit).'
+        help_size: 'Utilisez une image PNG ou JPEG en format paysage de 1200 x 630 pixels.'
+        help_usage: 'Cette image sera utilisée sur les réseaux sociaux lorsqu''un utilisateur partagera une page de votre site web (Facebook, X (anciennement Twitter), Reddit). En l''absence de celle-ci, c''est l''icône d''application du forum qui est utilisée, avec une petite carte sur X.'
       structured_data:
         replies_help: 'Décrivez également les réponses sur chaque page de discussion, avec leurs « J''aime » et leurs votes positifs lorsqu''ils sont disponibles. Lorsque cette option est désactivée, seuls le message d''ouverture et les réponses acceptées sont décrits.'
         replies_label: 'Inclure les réponses'
@@ -286,3 +293,5 @@ fof-seo:
         title: 'Cet objet n''est pas un objet SeoMeta pris en charge'
     profile_description: 'Profil de {username} | {discussion_count} discussions | {comment_count} messages'
     profile_title: 'Profil de {username}'
+  lib:
+    unknown_author: 'Auteur inconnu'
