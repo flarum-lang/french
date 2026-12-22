@@ -36,7 +36,7 @@ CHANGELOG
 * [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 2 changed, 100% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (4 changed, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (1 added, 100% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (4 added, 3 changed, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (4 added, 3 changed, 95% complete)
 * [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 100% complete)
 * [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (1 added, 100% complete)
 * [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (15 added, 1 changed, 100% complete)
