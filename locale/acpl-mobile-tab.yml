@@ -33,7 +33,9 @@ acpl-mobile-tab:
       url_help:
         external: 'L''adresse complète, incluant <code>https://</code>.'
         internal: 'La partie de l''adresse située après {baseUrl}, commençant par une barre oblique.'
+    retry_loading: 'Réessayer de charger les variantes et les éléments'
     scroll_settings:
+      heading: 'Comportement de défilement'
       threshold_help: 'Distance à parcourir à partir de la position actuelle pour basculer la visibilité.'
       threshold_label: 'Seuil de défilement (px)'
       toggle_label: 'Activer l''affichage lors du défilement'

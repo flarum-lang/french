@@ -8,7 +8,7 @@ acpl-lscache:
     cache_enabled_label: 'Activer LSCache'
     cache_exclude_help: 'Saisissez une expression régulière par ligne. <code>/private</code> correspond à tout chemin contenant /private ; <code>^/private$</code> correspond uniquement à /private. Les chaînes de requête sont ignorées. Les pages mises en cache existantes restent disponibles jusqu''à leur expiration ou leur purge. Pour appliquer immédiatement les exclusions, purgez les URL concernées via l''interface en ligne de commande (CLI) ou purgez toutes les entrées LSCache depuis le menu « Cache » de l''administration.'
     cache_exclude_label: 'Exclure les chemins d''accès de la mise en cache'
-    clearing_cache_listener_help: 'Désactiver cette option évite de devoir reconstruire le cache des pages après des modifications mineures apportées aux ressources. Les pages mises en cache peuvent charger les ressources reconstruites à partir des mêmes URL, tandis qu''un CDN tel que Cloudflare peut continuer à diffuser d’anciennes versions depuis son propre cache. Les paramètres des pages et les données des extensions peuvent également rester obsolètes. Lorsque cette option est désactivée, veillez à purger manuellement le LSCache après des mises à jour majeures ou des modifications apportées aux extensions.'
+    clearing_cache_listener_help: 'Purge également LSCache lorsque des extensions sont activées ou désactivées. Désactiver cette option évite de reconstruire le cache des pages après des modifications mineures, mais les pages mises en cache peuvent conserver des paramètres obsolètes, des données d''extension ou des manifestes de blocs de ressources jusqu''à une purge manuelle.'
     clearing_cache_listener_label: 'Purger LSCache lorsque le cache Flarum est vidé'
     drop_qs_help: "Saisissez les noms des paramètres de requête à ignorer lors de la mise en cache, à raison d'un par ligne, par exemple <code>fbclid</code> ou <code>utm*</code>. Les URL qui ne diffèrent que par ces paramètres partagent la même page mise en cache. N'ignorez que les paramètres qui ne modifient pas le contenu de la page. Nécessite LSWS v5.2.3 ou une version plus récente. <a>En savoir plus sur la suppression des chaînes de requête</a>.<br></br>\n⚠️ Ce paramètre modifiera le fichier .htaccess.\n"
     drop_qs_label: 'Abandonner les chaînes de requête'
@@ -29,10 +29,18 @@ acpl-lscache:
       type_label: 'Purge par'
     purge_on_discussion_update_help: 'Saisissez les URL ou mettre en cache les étiquettes que vous souhaitez supprimer lors de la mise à jour d''une discussion, une par ligne. L''URL doit commencer par <code>/</code>, comme par exemple <code>/classements</code>, et les étiquettes doivent quant à elles commencer par <code>tag=</code>, comme par exemple <code>tag=classements</code>. Pour les itinéraires multiples, il est plus rapide d''ajouter une règle dans le fichier .htaccess avec une expression régulière qui marque les itinéraires et d''entrer uniquement cette balise ici. <a>En savoir plus</a>. Par défaut, le cache de la page d''accueil et des discussions mises à jour est purgé.'
     purge_on_discussion_update_label: 'Purger les URL ou mettre en cache les étiquettes lors de la mise à jour d''une discussion'
+    sections:
+      automatic_purging: 'Purge automatique'
+      paths_and_qs: 'Chemins d''accès et chaînes de requête'
+      public_cache: 'Cache public'
+      status_codes: 'Codes de statut'
     serve_stale_help: 'Lorsque le contenu mis en cache est purgé, autorisez LiteSpeed à servir la version précédemment mise en cache tout en générant une nouvelle copie. Cela réduit la charge du serveur, mais les visiteurs peuvent temporairement voir du contenu obsolète. Si cette option est désactivée, les visiteurs doivent attendre que la page soit actualisée.'
     serve_stale_label: 'Servir du contenu obsolète'
     status_codes_cache_help: 'Spécifiez un code d''état HTTP et le nombre de secondes pour la mise en cache de cette page, séparés par un espace. Une par ligne.'
     status_codes_cache_label: 'Code d''état HTTP par défaut TTL de la page'
+    tabs:
+      caching: 'Mise en cache'
+      rules: Règles
     test_failed_alert: 'Il semble que votre serveur ne prenne pas en charge LSCache. Vérifiez la configuration de votre serveur. Serveur détecté : <b>{server}</b>, type de LiteSpeed détecté : <b>{type}</b>.'
   forum:
     purge:
