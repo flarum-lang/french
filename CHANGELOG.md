@@ -28,6 +28,8 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (6 added, 1 changed, 100% complete)
+* [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (2 added, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (1 added, 1 changed, 100% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 2 changed, 100% complete)
