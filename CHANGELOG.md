@@ -12,6 +12,9 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (50% complete)
+* [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (50% complete)
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (33% complete)
 * [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (100% complete)
 * [`kbexit/clipboard`](https://linkrobins.com/Karl/flarum-clipboard.git) (100% complete)
 * [`kbexit/countdown-widget`](https://linkrobins.com/Karl/flarum-countdown-widget.git) (100% complete)
