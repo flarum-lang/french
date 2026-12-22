@@ -65,10 +65,12 @@ fof-reactions:
         save_settings: 'Enregistrer les paramètres'
     permissions:
       delete_post_reactions_label: 'Supprimer les réactions aux messages'
+      react_messages_label: 'Réagir aux messages'
       react_posts_label: 'Réagir aux messages'
       see_reactions_label: 'Voir qui a réagi aux messages'
   forum:
     disabled-reaction: 'Vous ne pouvez pas utiliser cette réaction pour le moment, veuillez actualiser la page'
+    message_notification: '{username} a réagi avec {reaction} à votre message'
     mod_item: 'Voir les réactions'
     modal:
       anonymous_count: '{count, plural, one {# utilisateur anonyme} other {# utilisateurs anonymes}}'
@@ -86,6 +88,7 @@ fof-reactions:
     reacting-own-post: 'Vous ne pouvez pas réagir à votre propre message'
     reaction_button_label: 'Réagir avec {reaction}'
     settings:
+      notify_message_reacted_label: 'Quelqu''un a réagi à l''un de mes messages'
       notify_post_reacted_label: 'Quelqu''un a réagi à l''un de mes messages'
     unreact_button_label: 'Supprimer la réaction'
     warning: 'Votre réaction a été convertie'

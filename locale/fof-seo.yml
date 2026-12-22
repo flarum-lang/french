@@ -99,7 +99,9 @@ fof-seo:
         google_www: 'Lorsque vous saisissez votre nom de domaine, vous devez vous poser la question suivante : souhaitez-vous utiliser le sous-domaine « www » dans les résultats de recherche ? Vous ne pourrez <strong>pas</strong> modifier ce paramètre ultérieurement. Enregistrer votre nom de domaine plusieurs fois dans Google Search Console n''améliorera pas votre classement.'
         heading: 'Soumettez votre site web aux moteurs de recherche'
         intro: 'Il est recommandé de signaler l''existence de votre site aux moteurs de recherche. Cette page vous guidera pour y parvenir avec succès.'
+        sitemap_missing: 'Vous n''avez pas encore de plan du site. Installez d''abord FoF Sitemap, comme l''explique le <a>bilan de santé</a>, puis soumettez votre forum ici.'
         sitemap_tip: 'Il est recommandé de disposer d''un plan du site avant de suivre ce guide. Si vous n''avez pas encore un plan du site, <a>cliquez ici pour en savoir plus à ce sujet</a>.'
+        sitemap_url: 'Votre plan du site se trouve à l''adresse {url}. Soumettez cette adresse dans chacun de ces services :'
         yahoo_body: 'Si vous souhaitez ajouter votre site web aux résultats de recherche Yahoo, veuillez finaliser votre inscription aux résultats de recherche Bing. Yahoo utilisera ces données.'
         yahoo_heading: 'Ajoutez votre site web aux résultats de recherche Yahoo'
         yandex_heading: 'Ajoutez votre site web aux résultats de recherche Yandex'
@@ -133,17 +135,36 @@ fof-seo:
     permissions:
       category_label: SEO
       configure_seo: 'Autoriser la configuration du SEO'
+    sections:
+      links:
+        label: Liens
+      search_results:
+        label: 'Résultats de la recherche'
+      social:
+        label: 'Partage sur les réseaux sociaux'
+      structured_data:
+        description: 'Les moteurs de recherche analysent ces informations pour comprendre vos discussions et les afficher dans les résultats du forum.'
+        label: 'Données structurées'
     settings:
       crawl:
         button: 'Configurer les paramètres d''indexation des messages'
         heading: 'Paramètres d’indexation des messages de discussion'
         help: 'Il s''agit d''un paramètre important concernant l''exploration de vos messages de discussion dans les résultats de recherche.'
+      dofollow:
+        add: 'Ajouter domaine'
+        add_placeholder: 'Ajouter un domaine'
+        domain_label: 'Domaines dofollow'
+        forum_label: 'Votre forum, toujours suivi'
+        help: 'Les liens vers d''autres sites présents dans les messages s''ouvrent dans un nouvel onglet et sont marqués « nofollow », afin que les moteurs de recherche ne leur transmettent pas le référencement de votre forum. Les liens vers votre forum, affichés en premier, ainsi que vers les domaines répertoriés ici, sont suivis, tout comme leurs sous-domaines. Saisissez un domaine tel que flarum.org. Ne saisissez pas de suffixe commun à de nombreux sites, tel que co.uk ou github.io : tous les sites qui s''y trouvent seraient alors suivis. <a>En savoir plus</a>'
+        label: 'Domaines dofollow'
+        remove: 'Supprimer {domain}'
       indexing:
         heading: 'Contrôles de l''indexation'
         profiles_help: 'Lorsque cette option est activée, les pages de profil utilisateur émettent une balise meta « noindex » afin qu''elles n''apparaissent pas dans les résultats de recherche. Les liens présents sur la page sont toutefois suivis, ce qui permet aux robots d''indexation d''accéder au contenu vers lequel ils renvoient.'
         profiles_label: 'Désindexer les pages de profil'
         tags_button: 'Sélectionnez les étiquettes'
         tags_help: 'Les discussions dans les étiquettes sélectionnées (ainsi que les pages de ces étiquettes) seront exclues des résultats de recherche grâce à la balise meta « noindex ». Les liens continuent toutefois d''être suivis. La sélection d''une étiquette parente couvre également ses étiquettes enfants.'
+        tags_label: 'Étiquettes non indexées'
         tags_none_selected: 'Aucune étiquette n''est exclue de l''indexation.'
       info:
         maintain: 'Vérifiez tous vos paramètres lors de la première configuration de cette extension. Maintenez-les à jour pour obtenir les meilleurs résultats de recherche.'
@@ -166,6 +187,9 @@ fof-seo:
         heading: 'Image destinée aux réseaux sociaux'
         help_size: 'Une image carrée est attendue. La taille recommandée est de 1200 × 1200 pixels. Sinon, veuillez utiliser une image en format paysage ; la taille recommandée est de 1200 × 630 pixels.'
         help_usage: 'Cette image sera utilisée sur les réseaux sociaux lorsqu''un utilisateur partagera une page de votre site web (Facebook, X (anciennement Twitter), Reddit).'
+      structured_data:
+        replies_help: 'Décrivez également les réponses sur chaque page de discussion, avec leurs « J''aime » et leurs votes positifs lorsqu''ils sont disponibles. Lorsque cette option est désactivée, seuls le message d''ouverture et les réponses acceptées sont décrits.'
+        replies_label: 'Inclure les réponses'
       twitter_card:
         heading: 'Taille de la carte X (anciennement Twitter)'
         help: 'Lorsque votre forum est partagé sur X (anciennement Twitter), il affichera une image (si une image a été configurée pour les réseaux sociaux). Il peut s''agir d''une grande carte avec une grande image, ou d''une petite carte (résumé) avec une image plus petite.'
@@ -175,6 +199,12 @@ fof-seo:
         button: 'Revenir à la vue d''ensemble et revérifier'
         heading: 'Avez-vous mis à jour ce paramètre ?'
         help: 'Lorsque vous pensez être prêt, cliquez sur le bouton ci-dessous pour vérifier à nouveau l''état de ce paramètre.'
+    sitemap_settings:
+      profiles_noindexed: 'FoF SEO exclut les profils d''utilisateurs des résultats de recherche, ils n''apparaissent donc pas non plus dans le plan du site. Pour modifier cela, consultez <a>les paramètres de FoF SEO</a>.'
+    tabs:
+      indexing: Indexation
+      links: Liens
+      search: 'Recherche et partage'
   forum:
     controls:
       configure_seo: 'Configurer le référencement'
