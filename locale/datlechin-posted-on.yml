@@ -6,23 +6,29 @@ datlechin-posted-on:
   admin:
     settings:
       display_mode_help: 'Détails par publication. Le détail complet est toujours disponible dans l''info-bulle.'
-      display_mode_label: 'Ce qui doit s''afficher à côté d''un message'
-      display_mode_os_browser: 'Système d''exploitation et navigateur (p. ex. Windows 11 · Chrome 121)'
-      display_mode_os_only: 'Système d''exploitation uniquement (p. ex. Windows 11)'
+      display_mode_label: 'Afficher à côté des messages'
+      display_mode_os_browser: 'Système d''exploitation et navigateur (Windows 11 · Chrome 121)'
+      display_mode_os_only: 'Système d''exploitation (Windows 11)'
+      display_mode_text: 'L''info-bulle affiche toujours le système d''exploitation, le navigateur et l''appareil.'
       skip_guests_help: 'Lorsque cette option est activée, les messages rédigées par des comptes invités ne contiennent aucune métadonnée de la plateforme.'
       skip_guests_label: 'Ne pas collecter pour les invités'
   forum:
     device_types:
       camera: Caméra
       'car browser': Voiture
+      car_browser: Voiture
       console: Console
       desktop: 'Ordinateur de bureau'
       'feature phone': Téléphone
+      feature_phone: Téléphone
       peripheral: Périphérique
       phablet: Phablette
       'portable media player': 'Lecteur multimédia'
+      portable_media_player: 'Lecteur multimédia'
       'smart display': 'Écran connecté'
       'smart speaker': 'Enceinte connectée'
+      smart_display: 'Écran connecté'
+      smart_speaker: 'Enceinte connectée'
       smartphone: Téléphone
       tablet: Tablette
       tv: TV
@@ -34,4 +40,4 @@ datlechin-posted-on:
         device: Appareil
         os: 'Système d''exploitation'
     settings:
-      privacy_disclose_posted_on_label: 'Indiquer aux autres depuis quel appareil je publie'
+      privacy_disclose_posted_on_label: 'Autoriser les autres à voir l''appareil depuis lequel je publie'

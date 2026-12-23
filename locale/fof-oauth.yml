@@ -78,6 +78,7 @@ fof-oauth:
       title: 'Compte associé'
     error:
       already_linked: 'Ce compte est déjà associé à un autre utilisateur.'
+      back_button: Retour
       bad_verification_code: 'Jeton de vérification invalide ou expiré. Veuillez réessayer.'
       invalid_state: 'État invalide. Veuillez réessayer.'
       provider_misconfigured: 'Cette méthode de connexion n''est pas configurée correctement. Veuillez contacter les administrateurs du forum.'

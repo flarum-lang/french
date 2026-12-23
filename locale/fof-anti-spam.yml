@@ -199,16 +199,26 @@ fof-anti-spam:
         checks_heading: 'Ce qu''il faut vérifier'
         confidence_help: 'Le niveau de confiance est un indicateur raisonnablement bon que le champ testé entraînera une activité indésirable. Définissez votre niveau de confiance en pourcentage. Si le champ est égal ou supérieur à ce chiffre, l''inscription sera bloquée, indépendamment du test de « fréquence » ci-dessus.'
         confidence_label: Confiance
+        domain_label: 'Vérification anti-spam du domaine de messagerie'
         email_hash_help: 'Transmettez un hachage MD5 de l''adresse de courriel si vous souhaitez ne pas transmettre l''adresse électronique elle-même. Cette méthode permet de contourner tous les contrôles de listes noires, de normalisation et de contournement de l''obscurcissement.'
         email_hash_label: 'Utiliser une adresse électronique hachée'
         email_label: 'Vérification de l''adresse de courriel'
         frequency_help: "Le nombre de rapports des indésirables entre toutes les vérifications activées qui déclencheront le filtre anti-spam.\nExemple : si l'adresse de courriel a 1 réponse et l'adresse IP a 2 réponses, il y aura 3 réponses au total. Si le seuil est fixé à 3 ou moins, l'inscription sera empêchée.\n"
         frequency_label: Seuil
-        introduction: "Vérifie les inscriptions des nouveaux utilisateurs dans la base de données de <a>StopForumSpam</a>. Si les seuils de <code>confidence</code> ou de <code>fréquence</code> sont atteints, l'utilisateur sera empêché de finaliser son inscription sur votre forum.\n\nL'enregistrement SSO via <code>fof/oauth</code> et <code>fof/passport</code> est également pris en charge. D'autres fournisseurs SSO devraient fonctionner, mais n'ont pas été testés.\n"
+        introduction: "Choisissez comment vérifier les nouvelles inscriptions par rapport à <a>StopForumSpam</a>. La désactivation de l'intégration désactive à la fois les vérifications et les rapports.\n\nL'enregistrement SSO via <code>fof/oauth</code> et <code>fof/passport</code> est également pris en charge. D'autres fournisseurs SSO devraient fonctionner, mais n'ont pas été testés.\n"
         ip_label: 'Vérification de l''adresse IP'
+        lists_missing: 'Aucune liste de blocage n''est encore disponible. Une fois le mode hors ligne enregistré, le planificateur de Flarum les télécharge automatiquement. Les vérifications commencent après le premier téléchargement réussi.'
+        lists_refresh: 'Actualiser le statut'
+        lists_stale: ' Les listes datent de plus de deux jours. Vérifiez le planificateur et les journaux de Flarum.'
+        lists_updated: 'Dernière mise à jour des listes de blocage : {when}.'
         lookup_failed: 'Impossible d''accéder à StopForumSpam (premier échec : {when}). Les inscriptions sont autorisées sans vérification jusqu''à ce que le service soit rétabli.'
         max_listing_age_help: 'Une observation datant d''il y a plusieurs années ne nous apprend pas grand-chose sur la personne qui s''inscrit aujourd''hui. 0 conserve toutes les inscriptions, quelle que soit leur ancienneté. Les domaines et réseaux figurant sur la liste noire sont toujours pris en compte, indépendamment de cela.'
         max_listing_age_label: 'Ignorer les listes anciennes de plus de (en jours)'
+        mode_disabled: Désactivé
+        mode_label: Mode
+        mode_offline: 'Listes de blocage hors ligne'
+        mode_online: 'API en ligne'
+        offline_help: 'Le forum télécharge quatre listes de blocage chaque jour. Une correspondance sur n''importe quel champ activé bloque l''inscription. Aucune donnée utilisateur n''est envoyée à StopForumSpam, même si une clé API est enregistrée.'
         region_closest_label: 'Le plus proche'
         region_europe_label: Europe
         region_us_label: 'États-Unis d''Amérique'

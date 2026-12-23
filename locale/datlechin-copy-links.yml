@@ -6,3 +6,4 @@ datlechin-copy-links:
   forum:
     copy_link_button: 'Copier le lien'
     link_copied_message: 'Lien copié dans le presse-papiers !'
+    link_copy_failed_message: 'Impossible de copier le lien.'

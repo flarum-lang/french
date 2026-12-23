@@ -7,6 +7,7 @@ fof-horizon:
     settings:
       email_concurrency: 'Courriels sortants simultanés'
       email_concurrency_help: "Nombre maximal de courriels envoyés simultanément. Une variable d'environnement\n(REDIS_HORIZON_EMAIL_CONCURRENCY) ou une valeur dans « config.php », si elle est définie, prévaut\nsur ce paramètre.\n"
+      history_tab: 'Historique des tâches'
       locked_by_code: 'Définir dans le code (config.php ou extend.php) sur {value} — modifiez la valeur à cet endroit, pas ici.'
       locked_by_env: 'Définir via une variable d''environnement sur {value} — modifiez la valeur à cet endroit, pas ici.'
       mail_help: "Contrôlez le nombre de courriels envoyés simultanément. Chaque processus envoie un\ncourriel à la fois ; il s'agit donc du nombre de messages sortants simultanés.\nRéglez cette valeur en fonction de la limite de connexions simultanées imposée par votre fournisseur de messagerie afin de ne pas\nla dépasser. Laissez ce champ vide pour conserver la valeur par défaut (1).\n"
@@ -19,16 +20,17 @@ fof-horizon:
       trim_completed_help: "Ce tableau est utilisé pour afficher les tâches terminées dans le tableau de bord d'Horizon.\n"
       trim_failed: 'Ajuster les tâches échouées'
       trim_failed_help: "Ce tableau est utilisé pour afficher les tâches qui ont échoué dans le tableau de bord d'Horizon.\n"
-      trim_help: "Vous pouvez configurer ici la durée (en minutes) pendant laquelle Horizon\ndoit conserver les tâches récentes et les tâches ayant échoué. En règle\ngénérale, les tâches récentes sont conservées pendant une heure, tandis\nque toutes les tâches ayant échoué sont stockées pendant une semaine entière.\n"
+      trim_help: "Durée, en minutes, pendant laquelle les tâches restent listées dans le tableau de bord Horizon. Les nouvelles tâches\nsont immédiatement prises en compte après une modification ; redémarrez Horizon pour l'appliquer également au nettoyage\ndes anciennes tâches.\n"
       trim_monitored: 'Ajuster les tâches surveillées'
       trim_monitored_help: "Ce tableau est utilisé pour afficher les tâches surveillées dans le tableau de bord d'Horizon.\n"
-      trim_pending: 'Ajuster les tâches en attente'
+      trim_pending: 'Tâches en attente (minutes)'
       trim_pending_help: "Ce tableau est utilisé pour afficher les tâches en attente dans le tableau de bord d'Horizon.\n"
       trim_recent: 'Ajuster les tâches récentes'
       trim_recent_failed: 'Ajuster les tâches récemment échouées'
       trim_recent_failed_help: "Ce tableau est utilisé pour afficher les dernières tâches ayant échoué dans le tableau de bord d'Horizon.\n"
       trim_recent_help: "Ce tableau est utilisé pour afficher les tâches récentes dans le tableau de bord d'Horizon.\n"
-      trim_title: 'Réglages de l''ajustement'
+      trim_title: Tâches
+      workers_tab: Processus
     stats:
       auto_refresh: 'Actualisation automatique'
       data:

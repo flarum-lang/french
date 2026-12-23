@@ -6,6 +6,8 @@ fof-amazon-affiliation:
   admin:
     settings:
       field:
+        disable-locale-redirect: 'Empêcher Amazon de rediriger les visiteurs vers leur boutique locale'
+        disable-locale-redirect-help: 'Ajoute <code>creatorsDisableRedirect=true</code> aux liens et aux fiches produits des places de marché ci-dessous, afin que, par exemple, un lien vers amazon.com reste sur amazon.com au lieu de rediriger les visiteurs Français vers amazon.fr.'
         help-mediaembed: 'Les cartes produit utilisent toujours l''étiquette que vous avez configuré ; par conséquent, le paramètre « conserver les étiquettes existantes » ne s''applique qu''aux liens en texte brut.'
         keep-existing-tag: 'Conserver les étiquettes d''affiliation Amazon des liens d''origines au lieu de les remplacer'
         keep-existing-tag-help: 'Par défaut, toute étiquette existante dans le lien d''origine est remplacée par l''étiquette que vous définissez ci-dessous.'
