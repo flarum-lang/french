@@ -33,11 +33,12 @@ CHANGELOG
 
 * [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (6 added, 1 changed, 100% complete)
 * [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (2 added, 100% complete)
-* [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) (2 changed, 62% complete)
+* [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) (3 added, 3 changed, 100% complete)
 * [`datlechin/flarum-copy-links`](https://github.com/datlechin/flarum-copy-links) (1 added, 100% complete)
 * [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) (9 changed, 100% complete)
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (6 added, 4 changed, 100% complete)
 * [`datlechin/flarum-silent-edit`](https://github.com/datlechin/flarum-silent-edit) (1 added, 100% complete)
+* [`datlechin/flarum-title-length`](https://github.com/datlechin/flarum-title-length) (1 added, 4 changed, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (1 added, 1 changed, 100% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
 * [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 2 changed, 100% complete)
