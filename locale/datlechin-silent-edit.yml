@@ -6,6 +6,7 @@ datlechin-silent-edit:
   admin:
     permissions:
       clearLastEdit: 'Effacer les informations de la dernière modification'
+      clear_last_edit_label: 'Effacer les informations relatives à la dernière modification'
   forum:
     post_controls:
       clear_last_edit_button: 'Effacer la dernière modification'

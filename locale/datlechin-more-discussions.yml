@@ -5,20 +5,20 @@
 datlechin-more-discussions:
   admin:
     settings:
-      block_name_help: 'Le nom du bloc (<code>Dernières discussions</code> par défaut)'
-      block_name_label: 'Nom du bloc'
+      block_name_help: 'Laisser vide pour utiliser « Dernières discussions ».'
+      block_name_label: Titre
       discussion_limit_help: 'Le nombre de discussions à afficher (<code>5</code> par défaut)'
-      discussion_limit_label: 'Limite de discussions'
-      discussion_related_help: 'Recherche des résultats apparentés par titre de discussion. <b>Attention :</b> cela peut avoir un impact important sur les performances de votre site, surtout s''il s''agit d''un gros site. Pour résoudre ce problème, utilisez cette option en combinaison avec l''extension <b>clarkwinkelmann/flarum-ext-scout</b>.'
-      discussion_related_label: 'Résultats apparentés'
-      filter_by_help: 'Filtrer les discussions (<code>Activité</code> par défaut)'
-      filter_by_label: 'Filtrer par'
+      discussion_limit_label: 'Nombre de discussions'
+      discussion_related_help: 'Afficher uniquement les discussions dont le titre correspond à celui de cette discussion lors d''une recherche. Cela peut ralentir les grands forums.'
+      discussion_related_label: 'Discussions connexes'
+      filter_by_help: '« Tendances » et « Les plus votées » nécessitent FoF Gamification.'
+      filter_by_label: 'Trier par'
       filter_dropdown:
-        hot: 'Tendance (nécessaire pour fof/gamification)'
+        hot: Tendance
         latest: Activité
         newest: Nouveauté
         oldest: Ancienneté
         top: Popularité
-        votes: 'Votes (nécessaire pour fof/gamification)'
+        votes: 'Les plus votées'
   forum:
     block_default_name: 'Dernières discussions'

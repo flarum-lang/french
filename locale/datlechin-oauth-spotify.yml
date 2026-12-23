@@ -3,6 +3,13 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 fof-oauth:
+  admin:
+    settings:
+      providers:
+        spotify:
+          client_id_label: '=> fof-oauth.ref.settings.client_id'
+          client_secret_label: '=> fof-oauth.ref.settings.client_secret'
+          description: 'Créez une application sur {link}. Avec l''offre personnelle de Spotify, seuls le propriétaire de l''application et les utilisateurs ajoutés sous « Gestion des utilisateurs » peuvent se connecter.'
   forum:
     log_in:
       with_spotify_button: '=> fof-oauth.forum.log_in.with_button'
