@@ -33,6 +33,7 @@ CHANGELOG
 
 * [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (6 added, 1 changed, 100% complete)
 * [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (2 added, 100% complete)
+* [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) (2 changed, 62% complete)
 * [`datlechin/flarum-copy-links`](https://github.com/datlechin/flarum-copy-links) (1 added, 100% complete)
 * [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) (9 changed, 100% complete)
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (6 added, 4 changed, 100% complete)
