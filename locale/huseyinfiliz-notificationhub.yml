@@ -15,6 +15,7 @@ huseyinfiliz-notificationhub:
     settings:
       add_button: 'Ajouter un type de notification'
       add_notification_type: 'Ajouter un type de notification'
+      delete_button: Supprimer
       delete_confirm: 'Êtes-vous sûr de vouloir supprimer ce type de notification et toutes les notifications qui lui sont associées ?'
       edit_notification_type: 'Modifier le type de notification'
       fields:

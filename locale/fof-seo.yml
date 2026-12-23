@@ -233,6 +233,13 @@ fof-seo:
         managed_by: 'Source de l''image gérée par {source}'
         placeholder: 'Saisissez l''URL de l''image'
         upload: 'Transférer un fichier'
+      include_replies:
+        help: 'Décrire les réponses dans les données structurées de cette discussion pour les moteurs de recherche. Une réponse acceptée est décrite dans tous les cas.'
+        label: 'Inclure les réponses'
+        options:
+          default: 'Utiliser les paramètres par défaut du forum'
+          exclude: Exclure
+          include: Inclure
       keywords:
         comma_note: 'Remarque : les mots-clés doivent être séparés par une virgule.'
         example: 'Exemple : flarum, développement web, forum, pommes, sécurité'
