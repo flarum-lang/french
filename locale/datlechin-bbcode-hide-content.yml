@@ -5,8 +5,8 @@
 datlechin-bbcode-hide-content:
   admin:
     permissions:
-      bypass_like_label: 'Contourner l''exigence d''aimer'
-      bypass_reply_label: 'Contourner l''exigence de répondre'
+      bypass_like_label: 'Voir le contenu masqué jusqu''à ce qu''il soit aimé'
+      bypass_reply_label: 'Voir le contenu masqué jusqu''à ce qu''il reçoive une réponse'
   forum:
     composer:
       hide_like_tooltip: 'Masquer jusqu''à ce que le contenu soit aimé'
