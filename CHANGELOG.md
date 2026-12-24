@@ -7,7 +7,7 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (1 added, 1 changed).
+* Updated Flarum core translations (71 added, 4 changed).
 * Updated validation translations (1 added).
 
 
@@ -40,9 +40,9 @@ CHANGELOG
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (6 added, 4 changed, 100% complete)
 * [`datlechin/flarum-silent-edit`](https://github.com/datlechin/flarum-silent-edit) (1 added, 100% complete)
 * [`datlechin/flarum-title-length`](https://github.com/datlechin/flarum-title-length) (1 added, 4 changed, 100% complete)
-* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 1 changed, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 3 changed, 100% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
-* [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 2 changed, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 5 changed, 100% complete)
 * [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 2 changed, 100% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (4 changed, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (1 added, 1 changed, 100% complete)
