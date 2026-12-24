@@ -1029,7 +1029,7 @@ core:
       weights:
         light: Léger
         regular: Régulier
-        solid: Solide
+        solid: Plein
         thin: Fin
     index_sort:
       az_button: '=> core.ref.title_az'
