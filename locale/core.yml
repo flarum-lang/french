@@ -173,7 +173,7 @@ core:
       email_logo_text: 'Transférez une image qui s''affichera en haut de vos courriels. Elle sera enregistrée dans un format compatible avec tous les clients de messagerie. Si vous n''en transférez pas, vos courriels afficheront une copie de votre logo. Si vos courriels affichent le titre du forum à la place de votre logo, transférez à nouveau votre logo.'
       enter_hex_message: 'Veuillez saisir un code de couleur hexadécimal.'
       favicon_heading: Favicon
-      favicon_text: 'Transférez une image qui sera affichée comme icône de raccourci du forum.'
+      favicon_text: 'Transférez une image qui sera affichée comme icône du forum dans les onglets du navigateur et les favoris. Une image carrée d''au moins 48 pixels de côté reste nette ; un fichier .ico fonctionne aussi.'
       logo_dark_mode_heading: 'Logo en mode sombre'
       logo_dark_mode_text: 'Transférez une autre image qui sera affichée lorsque le mode sombre est activé.'
       logo_heading: Logo
@@ -390,7 +390,24 @@ core:
       unregister_webhook_button: 'Retirer le webhook auprès du fournisseur'
       unregister_webhook_success: 'Webhook supprimé de votre fournisseur de messagerie.'
       webhook_password_label: 'Mot de passe du Webhook'
+      webhook_url_help: 'Ajoutez ce lien en tant que webhook dans le tableau de bord de votre fournisseur de messagerie, en activant les événements liés aux rebonds et aux plaintes pour indésirable.'
       webhook_url_label: 'URL du webhook'
+      webhook_url_provision_help: '« Enregistrer un webhook auprès du fournisseur » ajoute automatiquement ce lien à votre fournisseur de messagerie.'
+      webhook_username_help: 'Choisissez un nom d''utilisateur sans deux-points et un mot de passe fort. Ces informations sont requises par les pilotes qui authentifient les webhooks à l''aide d''un nom d''utilisateur et d''un mot de passe, ainsi que pour les forums utilisant l''authentification HTTP de base. Les identifiants sont inclus dans l''URL du webhook. Après les avoir modifiés, enregistrez à nouveau le webhook ou mettez à jour son URL dans le tableau de bord de votre fournisseur.'
+      webhook_username_label: 'Nom d''utilisateur du webhook'
+    email_bounces:
+      about: 'Événements liés aux rebonds et aux plaintes pour indésirable signalés par votre fournisseur de messagerie, comptabilisés sur chaque période. Inclut les événements concernant les utilisateurs qui ont depuis corrigé leur adresse.'
+      affected: '{count, plural, =0 {Aucune adresse affectée pour le moment} one {# adresse affectée pour le moment} other {# adresses affectées pour le moment}}'
+      load_error: 'Impossible de charger les statistiques de rebond. Veuillez réessayer plus tard.'
+      not_configured: 'La gestion des rebonds n''est pas entièrement configurée, aucun courriel en échec ne sera donc reçu. <a>Vérifiez vos paramètres de messagerie.</a>'
+      period_hour: 'Au cours de la dernière heure'
+      period_month: 'Au cours du dernier mois'
+      period_total: 'Depuis le début'
+      period_week: 'Au cours de la dernière semaine'
+      recovered: '{count, plural, =0 {aucune rétablie} one {# rétablie} other {# rétablies}}'
+      refresh: Actualiser
+      title: 'Courriels non distribués'
+      view_affected: 'Voir les utilisateurs affectés'
     extension:
       abandoned_no_replacement: 'Cette extension n''est plus maintenue par son auteur et pourrait ne plus recevoir de mises à jour.'
       abandoned_with_replacement: 'Cette extension a été remplacée par {replacement}. Envisagez de migrer vers le paquet de remplacement.'
@@ -401,6 +418,7 @@ core:
       disabled: Désactivée
       enable_to_see: 'Activez l''extension pour afficher et modifier ses paramètres.'
       enabled: Activée
+      general_tab: Général
       info_links:
         discuss: Discuter
         documentation: Documentation
@@ -410,6 +428,7 @@ core:
         website: 'Site internet'
       no_permissions: 'Cette extension n''a pas d''autorisation.'
       no_settings: 'Cette extension n''a pas de paramètre.'
+      no_settings_or_permissions: 'Cette extension ne dispose d''aucun paramètre ni d''aucune autorisation.'
       open_modal: 'Ouvrir les paramètres'
       permissions_title: Permissions
       purge_button: Purger
@@ -426,6 +445,7 @@ core:
         title_extension: 'Réinitialiser les paramètres de {extensionTitle}'
         warning: 'Cette action est irréversible. Les paramètres ci-dessous seront définitivement supprimés de la base de données et reviendront à leurs valeurs par défaut. Les données de cette extension ne seront pas affectées.'
       safe_mode_warning: 'Le mode sans échec est actuellement activé. Les extensions ne sont pas démarrées et leurs paramètres sont donc inaccessibles.'
+      unsaved_changes: 'Modifications non enregistrées'
     extensions-health-widget:
       abandoned_no_replacement: 'Aucun remplacement n''est disponible'
       abandoned_with_replacement: 'Remplacée par {replacement}'
@@ -512,6 +532,7 @@ core:
       participate_heading: Participer
       post_without_throttle_label: 'Répondre plusieurs fois sans attendre'
       read_heading: Lire
+      remove_scope_button: '=> core.ref.remove'
       remove_scope_confirmation: 'Êtes-vous sûr de vouloir supprimer le champ d''application {scope} ?'
       remove_scope_label: 'Supprimer le champ d''application {scope}'
       rename_discussions_label: 'Renommer les discussions'
@@ -547,12 +568,19 @@ core:
       saved_message: 'Vos modifications ont été enregistrées.'
       select_dropdown_custom_label: Personnaliser
       submit_button: '=> core.ref.save_changes'
+    streaming-warning:
+      check_again_button: 'Vérifier à nouveau'
+      detail: 'Ce serveur met en attente les réponses qui devraient parvenir au navigateur au fur et à mesure de leur écriture, et ne les envoie qu''une fois qu''elles sont complètes. L''état d''avancement, comme le vidage du cache, et les réponses qui sont écrites à mesure qu''elles arrivent, ne s''affichent qu''à la fin. Désactivez la mise en mémoire tampon pour ce site partout où elle est activée : output_buffering ou zlib.output_compression de PHP, mod_deflate d''Apache (ou flushpackets=on pour PHP-FPM derrière mod_proxy_fcgi), fastcgi_buffering ou proxy_buffering de nginx, ou encore un proxy ou un CDN situé en amont du site.'
+      label: 'Réponses mises en attente'
     upload_image:
       remove_button: '=> core.ref.remove'
+      set_by_extension_text: 'Définie par {extension}, elle ne peut donc pas être modifiée ici.'
+      set_in_code_text: 'Défini dans le code du forum, donc cela ne peut pas être modifié ici.'
       upload_button: 'Sélectionner une image…'
     users:
       create_user_button: 'Nouvel utilisateur'
       description: 'Une liste paginée de tous les utilisateurs de votre forum.'
+      filters_label: 'Filtrer par :'
       grid:
         columns:
           display_name:
@@ -561,6 +589,9 @@ core:
             title: '=> core.ref.email'
             visibility_hide: 'Masquer l''adresse de courriel'
             visibility_show: 'Afficher l''adresse de courriel'
+          email_bounced:
+            bounced: 'Échec de la livraison'
+            title: 'Livraison de courriel'
           group_badges:
             no_badges: Aucun
             title: Groupes
@@ -607,8 +638,8 @@ core:
     notification:
       default_title: Notification
       footer:
-        main_text: 'Ce courriel a été envoyé à {email} car vous êtes abonné aux notifications "{type}" sur [{forumTitle}]({forumUrl}).'
-        main_text_plain: 'Ce courriel a été envoyé à {email} car vous êtes abonné aux notifications "{type}" sur {forumTitle}.'
+        main_text: 'Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées sur votre compte sur [{forumTitle}]({forumUrl}).'
+        main_text_plain: 'Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées sur votre compte sur {forumTitle}.'
         settings_text: 'Gérez vos paramètres de notification [ici]({settingsLink}).'
         settings_text_plain: 'Gérez vos paramètres de notification ici : {settingsLink}'
         unsubscribe_text: 'Si vous ne souhaitez plus recevoir ce type de notification, [désabonnez-vous ici]({unsubscribeLink}).'
@@ -634,10 +665,13 @@ core:
       title: '=> core.ref.change_password'
     composer:
       close_tooltip: Fermer
+      discard_button: Abandonner
       exit_full_screen_tooltip: 'Quitter le mode plein écran'
       full_screen_tooltip: 'Mode plein écran'
+      keep_writing_button: 'Continuer à écrire'
       minimize_tooltip: Réduire
       preview_tooltip: Prévisualiser
+      restore_tooltip: Restaurer
     composer_discussion:
       body_placeholder: 'Rédigez un message…'
       discard_confirmation: 'Vous n''avez pas publié votre discussion. Souhaitez-vous l''abandonner ?'
@@ -699,8 +733,11 @@ core:
     index:
       all_discussions_link: '=> core.ref.all_discussions'
       cannot_start_discussion_button: 'Impossible de démarrer la discussion'
+      mark_all_as_read_button: '=> core.ref.mark_all_as_read'
       mark_all_as_read_confirmation: 'Êtes-vous sûr de vouloir marquer toutes les discussions comme lues ?'
       mark_all_as_read_tooltip: '=> core.ref.mark_all_as_read'
+      mark_filtered_as_read_button: 'Marquer comme lue'
+      mark_filtered_as_read_confirmation: 'Êtes-vous sûr de vouloir marquer les discussions correspondant aux filtres actuels comme lues ?'
       meta_title_text: '=> core.ref.all_discussions'
       refresh_tooltip: '=> core.ref.refresh'
       skip_to_main_content: 'Accéder au contenu principal'
@@ -726,6 +763,7 @@ core:
       too_many_attempts_message: '=> core.ref.too_many_login_attempts_message'
       username_or_email_placeholder: '=> core.ref.username_or_email_placeholder'
     notifications:
+      delete_all_button: 'Tout supprimer'
       delete_all_confirm: 'Êtes-vous sûr(e) de vouloir supprimer toutes les notifications ? Cette action n''est pas réversible'
       delete_all_tooltip: 'Supprimer toutes les notifications'
       discussion_renamed_text: '{username} a renommé le titre de la discussion'
@@ -739,6 +777,10 @@ core:
       edited_text: Modifié
       edited_tooltip: '{username} a modifié ce message {ago}'
       number_tooltip: 'Message #{number}'
+      source_api_label: API
+      source_api_tooltip: 'Publié via l''API'
+      source_app_tooltip: 'Publié via une application connectée'
+      source_text: 'via {source}'
     post_controls:
       delete_button: '=> core.ref.delete'
       delete_confirmation: 'Êtes-vous sûr de vouloir supprimer définitivement ce message ? Cette action est irréversible.'
@@ -804,6 +846,7 @@ core:
       token_item_title: '{title} - {token}'
       token_revoked: 'Jeton révoqué.'
       token_title_placeholder: /
+      unknown_device: 'Appareil inconnu'
     settings:
       account_heading: Compte
       change_email_button: '=> core.ref.change_email'
@@ -857,6 +900,9 @@ core:
       delete_success_message: 'L''utilisateur <i>{username} ({email})</i> a été supprimé'
       edit_button: '=> core.ref.edit'
       toggle_dropdown_accessible_label: 'Afficher le menu déroulant des contrôles des utilisateurs'
+    user_email_bounced:
+      alert_message: 'Le courriel envoyé à {email} a été rejeté ou signalé comme indésirable. Veuillez vérifier votre adresse courriel ou contacter un administrateur.'
+      update_button: 'Mettre à jour l''adresse courriel'
     user_email_confirmation:
       alert_message: '=> core.ref.confirmation_email_sent'
       resend_button: 'Renvoyer le courriel de confirmation'
@@ -880,6 +926,9 @@ core:
       reload_button: Actualiser
     badge:
       hidden_tooltip: Masquée
+    confirm_modal:
+      cancel_button: Annuler
+      confirm_button: Confirmer
     connection_restored_message: 'Votre connexion a été rétablie.'
     data_segment:
       label: '{label} :'
@@ -941,7 +990,12 @@ core:
         discussion:
           hint: 'identifiant de la discussion'
           key: discussion
+        source:
+          hint: 'api, ou une liste de sources séparées par des virgules'
+          key: source
       users:
+        bounced:
+          key: 'non distribué'
         email:
           hint: exemple@machine.local
           key: courriel
@@ -950,6 +1004,33 @@ core:
           key: groupe
     group_selector:
       placeholder: 'Choisir un groupe'
+    icon_image_input:
+      remove_button: Supprimer
+      replace_button: 'Remplacer l''image'
+      upload_button: 'Transférer une image'
+    icon_picker:
+      count_text: '{count, plural, one {# icône} other {# icônes}}'
+      families:
+        brands: Brands
+        classic: Classic
+        duotone: Duotone
+        sharp: Sharp
+        sharp_duotone: 'Sharp Duotone'
+      family_label: 'Famille d''icônes'
+      forced_style_text: 'Toutes les icônes de ce forum s''affichent dans le style défini sur la page « Avancé », le style que vous choisissez ici ne s''affichera donc pas tant que ce paramètre est activé.'
+      label: 'Sélectionner une icône'
+      more_text: '{shown} sur {count} affichée(s). Effectuez une recherche pour affiner les résultats.'
+      no_results_text: 'Aucune icône ne correspond.'
+      open_button: 'Sélectionner une icône'
+      remove_button: 'Supprimer l''icône'
+      search_placeholder: 'Rechercher des icônes, ou saisir une classe'
+      unreadable_text: 'Les icônes ne peuvent pas être listées ici, car les styles de ce forum proviennent d''un autre site qui ne l''autorise pas. Saisissez plutôt la classe d''une icône, par exemple {example}.'
+      use_button: 'Utiliser {value}'
+      weights:
+        light: Léger
+        regular: Régulier
+        solid: Solide
+        thin: Fin
     index_sort:
       az_button: '=> core.ref.title_az'
       latest_button: '=> core.ref.latest'

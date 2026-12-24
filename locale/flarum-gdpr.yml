@@ -157,9 +157,9 @@ flarum-gdpr:
       discussions:
         export_description: 'Exporte toutes les discussions que l''utilisateur a démarrées. Les données sont limitées au titre et à la date de création.'
       emailbounceevents:
-        anonymize_description: 'Supprime l''adresse courriel de l''historique des courriels en échec de l''utilisateur, tout en conservant des enregistrements anonymes à des fins statistiques.'
-        delete_description: 'Supprime l''historique des courriels en échec de l''utilisateur.'
-        export_description: 'Exporte l''historique des courriels en échec et des signalements de spam de l''utilisateur.'
+        anonymize_description: 'Supprime l''adresse courriel de l''historique des courriels non distribués de l''utilisateur, tout en conservant des enregistrements anonymes à des fins statistiques.'
+        delete_description: 'Supprime l''historique des courriels non distribués de l''utilisateur.'
+        export_description: 'Exporte l''historique des courriels non distribués et des signalements de spam de l''utilisateur.'
       forum:
         export_description: 'Exporte le titre du forum, l''URL, le nom d''utilisateur, l''adresse de courriel et la date du jour.'
       no_action: 'Aucune action n''a été entreprise.'
