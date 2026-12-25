@@ -27,7 +27,7 @@ CHANGELOG
 * [`kbexit/shoutbox`](https://linkrobins.com/KBExit/flarum-shoutbox.git) (100% complete)
 * [`kbexit/support`](https://linkrobins.com/KBExit/flarum-support.git) (79% complete)
 * [`kbexit/toc`](https://linkrobins.com/KBExit/flarum-toc.git) (100% complete)
-* [`kbexit/warble`](https://linkrobins.com/KBExit/flarum-warble.git) (100% complete)
+* [`kbexit/warble`](https://linkrobins.com/KBExit/flarum-warble.git) (79% complete)
 
 
 **Updated translations for extensions**:
