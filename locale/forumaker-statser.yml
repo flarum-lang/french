@@ -48,7 +48,10 @@ forumaker-statser:
       expand: 'Afficher les utilisateurs en ligne'
     routes:
       arena: 'Se bat dans l''arène'
+      arenarium_guide: 'En train d''explorer Arenarium'
+      designing_cards: 'En train de créer des cartes'
       discussion: 'discussion « {title} »'
+      doing_quests: 'En train d''accomplir des quêtes'
       flags: signalements
       generic: 'le forum'
       index: 'toutes les discussions'
@@ -56,11 +59,19 @@ forumaker-statser:
       private_discussion: 'une conversation privée'
       search: recherche
       settings: paramètres
+      shopping: 'En train de faire des achats'
+      showing_off_badges: 'En train d''exhiber ses succès'
       tag: 'étiquette « {name} »'
       tags: accueil
+      talmiar_guide: 'En train d''explorer Talmiar'
       user: 'profil de {name}'
+      viewing_hall_of_fame: 'En train de parcourir le Panthéon'
     widget:
+      daily_collapse: 'Masquer qui a visité au cours des dernières 24 heures'
+      daily_expand: 'Afficher qui a visité au cours des dernières 24 heures'
+      daily_label: 'Au cours des dernières 24 heures'
       discussions: '{count, plural, one {discussion} other {discussions}}'
+      empty_daily: 'Personne au cours des dernières 24 heures'
       empty_online: 'Il n''y a actuellement personne en ligne'
       guests_label: Invités
       hidden_label: Masqués

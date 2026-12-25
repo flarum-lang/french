@@ -114,7 +114,10 @@ fof-polls:
       poll_option_image:
         help: 'Transférer une image qui sera affichée à côté de la réponse au sondage (facultatif).'
         label: 'Image de la réponse au sondage'
+      public_poll_error: 'Les utilisateurs ont déjà voté, il n''est donc plus possible de rendre l''identité des votants visible.'
+      public_poll_has_votes: 'Cette option ne peut pas être activée une fois que les utilisateurs ont voté.'
       public_poll_label: 'Autoriser les utilisateurs de voir qui a voté'
+      public_poll_turning_off: 'Une fois que les utilisateurs ont voté, cette option ne peut plus être réactivée.'
       question_placeholder: Question
       settings_label: Vote
       submit: Envoyer

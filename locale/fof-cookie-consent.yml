@@ -12,7 +12,7 @@ fof-cookie-consent:
       buttonBackgroundColor: Arrière-plan
       buttonTextColor: Texte
       catchall_title: 'Cookies non déclarés'
-      colors_help: "La bannière s'adapte au thème de votre forum, y compris en mode sombre. Définissez une couleur\nuniquement pour la remplacer ; laissez le champ vide pour hériter de la couleur par défaut.\n"
+      colors_help: "La bannière s'adapte au thème de votre forum, y compris en mode sombre. Définissez une couleur\nuniquement pour la remplacer ; laissez le champ vide pour hériter de la couleur par défaut. La couleur que vous définissez reste\nla même en mode clair et en mode sombre ; veillez donc à définir à la fois une couleur d'arrière-plan et une couleur de texte.\nSi vous ne définissez qu'une couleur d'arrière-plan, le texte sera affiché en noir ou en blanc afin de\nrester lisible.\n"
       configuration_button_title: 'Lien « En savoir plus »'
       configuration_title: 'Options de configuration'
       equalWeightButtons: 'Accorder le même poids aux deux boutons'

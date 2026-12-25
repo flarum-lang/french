@@ -22,6 +22,9 @@ ianm-follow-users:
       be_followed_label: 'Autoriser les utilisateurs à suivre'
       follow_label: 'Suivre d''autres utilisateurs'
       view_followed_users_label: 'Afficher quels utilisateurs un membre suit'
+    sections:
+      profiles:
+        label: Profils
     settings:
       button-on-profile-label: 'Afficher le bouton « Suivre » directement sur l''en-tête du profil de l''utilisateur'
       quick-follow-help: 'Lorsque cette option est activée, le fait de cliquer sur « Suivre » pour une personne que l''utilisateur ne suit pas encore lui permet de la suivre immédiatement à ce niveau, sans confirmation préalable. Il peut modifier ce niveau par la suite.'

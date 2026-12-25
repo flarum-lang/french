@@ -63,6 +63,8 @@ fof-reactions:
         react_own_posts_help: 'Lorsque cette option est activée, les utilisateurs peuvent, sous réserve de disposer de l''autorisation, réagir à leurs propres messages sur le forum. Pour empêcher les utilisateurs de réagir à leurs propres messages, désactivez cette option.'
         react_own_posts_label: 'Les utilisateurs peuvent réagir à leurs propres messages,'
         save_settings: 'Enregistrer les paramètres'
+        show-reaction-times: 'Afficher quand les gens ont réagi'
+        show-reaction-times-help: 'Affiche l''heure à côté de chaque nom dans la liste des personnes ayant réagi, pour tous ceux qui peuvent voir cette liste. Les réactions antérieures à la mise en place de l’enregistrement des heures ne comportent pas cette indication.'
     permissions:
       delete_post_reactions_label: 'Supprimer les réactions aux messages'
       react_messages_label: 'Réagir aux messages'
