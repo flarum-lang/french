@@ -2,6 +2,80 @@ CHANGELOG
 =========
 
 
+5.0.24 (XXXX-XX-XX)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (90 added, 4 changed).
+* Updated validation translations (1 added).
+
+
+**Added support for new extensions**:
+
+* [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (100% complete)
+* [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (100% complete)
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (100% complete)
+* [`kbexit/auto-verify`](https://linkrobins.com/KBExit/flarum-auto-verify.git) (100% complete)
+* [`kbexit/clipboard`](https://linkrobins.com/KBExit/flarum-clipboard.git) (100% complete)
+* [`kbexit/countdown-widget`](https://linkrobins.com/KBExit/flarum-countdown-widget.git) (100% complete)
+* [`kbexit/font-sizer`](https://linkrobins.com/KBExit/flarum-font-sizer.git) (100% complete)
+* [`kbexit/html-widget`](https://linkrobins.com/KBExit/flarum-html-widget.git) (100% complete)
+* [`kbexit/markdown-widget`](https://linkrobins.com/KBExit/flarum-markdown-widget.git) (100% complete)
+* [`kbexit/op`](https://linkrobins.com/KBExit/flarum-op.git) (100% complete)
+* [`kbexit/referral`](https://linkrobins.com/KBExit/flarum-referral.git) (100% complete)
+* [`kbexit/shoutbox`](https://linkrobins.com/KBExit/flarum-shoutbox.git) (100% complete)
+* [`kbexit/support`](https://linkrobins.com/KBExit/flarum-support.git) (78% complete)
+* [`kbexit/toc`](https://linkrobins.com/KBExit/flarum-toc.git) (100% complete)
+* [`kbexit/warble`](https://linkrobins.com/KBExit/flarum-warble.git) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (6 added, 1 changed, 100% complete)
+* [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (2 added, 100% complete)
+* [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) (3 added, 3 changed, 100% complete)
+* [`datlechin/flarum-copy-links`](https://github.com/datlechin/flarum-copy-links) (1 added, 100% complete)
+* [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) (9 changed, 100% complete)
+* [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (6 added, 4 changed, 100% complete)
+* [`datlechin/flarum-silent-edit`](https://github.com/datlechin/flarum-silent-edit) (1 added, 100% complete)
+* [`datlechin/flarum-title-length`](https://github.com/datlechin/flarum-title-length) (1 added, 4 changed, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 3 changed, 100% complete)
+* [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 5 changed, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 2 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (4 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (1 added, 1 changed, 100% complete)
+* [`fof/amazon-affiliation`](https://github.com/FriendsOfFlarum/amazon-affiliation) (2 added, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (14 added, 4 changed, 100% complete)
+* [`fof/best-answer`](https://github.com/FriendsOfFlarum/best-answer) (2 added, 100% complete)
+* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 100% complete)
+* [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (1 added, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (1 changed, 100% complete)
+* [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (15 added, 1 changed, 100% complete)
+* [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (6 added, 100% complete)
+* [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (4 added, 17 changed, 100% complete)
+* [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (1 added, 100% complete)
+* [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (1 added, 100% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (1 added, 100% complete)
+* [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (3 added, 100% complete)
+* [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (5 changed, 100% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (5 added, 100% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (34 added, 13 changed, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (22 added, 2 changed, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 added, 1 changed, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (7 added, 100% complete)
+* [`forumaker/statser`](https://github.com/forumaker/Statser) (11 added, 100% complete)
+* [`huseyinfiliz/notificationhub`](https://github.com/huseyinfiliz/notificationhub) (1 added, 100% complete)
+* [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) (1 changed, 100% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (4 added, 100% complete)
+* [`ianm/html-head`](https://github.com/imorland/html-head) (9 added, 5 changed, 100% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (2 added, 100% complete)
+
+
+All changes: [5.0.23...5.0.24](https://github.com/flarum-lang/french/compare/5.0.23...5.0.24).
+
+
 5.0.23 (2026-12-17)
 -------------------
 
