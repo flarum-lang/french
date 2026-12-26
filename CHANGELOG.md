@@ -17,7 +17,7 @@ CHANGELOG
 * [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (100% complete)
 * [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (100% complete)
 * [`kbexit/auto-verify`](https://linkrobins.com/KBExit/flarum-auto-verify.git) (100% complete)
-* [`kbexit/clipboard`](https://linkrobins.com/KBExit/flarum-clipboard.git) (100% complete)
+* [`kbexit/clipboard`](https://linkrobins.com/KBExit/flarum-clipboard.git) (90% complete)
 * [`kbexit/countdown-widget`](https://linkrobins.com/KBExit/flarum-countdown-widget.git) (100% complete)
 * [`kbexit/font-sizer`](https://linkrobins.com/KBExit/flarum-font-sizer.git) (100% complete)
 * [`kbexit/html-widget`](https://linkrobins.com/KBExit/flarum-html-widget.git) (100% complete)
