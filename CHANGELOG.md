@@ -7,7 +7,7 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (71 added, 4 changed).
+* Updated Flarum core translations (90 added, 4 changed).
 * Updated validation translations (1 added).
 
 
@@ -25,7 +25,7 @@ CHANGELOG
 * [`kbexit/op`](https://linkrobins.com/KBExit/flarum-op.git) (100% complete)
 * [`kbexit/referral`](https://linkrobins.com/KBExit/flarum-referral.git) (100% complete)
 * [`kbexit/shoutbox`](https://linkrobins.com/KBExit/flarum-shoutbox.git) (100% complete)
-* [`kbexit/support`](https://linkrobins.com/KBExit/flarum-support.git) (79% complete)
+* [`kbexit/support`](https://linkrobins.com/KBExit/flarum-support.git) (78% complete)
 * [`kbexit/toc`](https://linkrobins.com/KBExit/flarum-toc.git) (100% complete)
 * [`kbexit/warble`](https://linkrobins.com/KBExit/flarum-warble.git) (100% complete)
 
@@ -68,7 +68,7 @@ CHANGELOG
 * [`forumaker/statser`](https://github.com/forumaker/Statser) (11 added, 100% complete)
 * [`huseyinfiliz/notificationhub`](https://github.com/huseyinfiliz/notificationhub) (1 added, 100% complete)
 * [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) (1 changed, 100% complete)
-* [`ianm/follow-users`](https://github.com/imorland/follow-users) (1 added, 95% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (4 added, 100% complete)
 * [`ianm/html-head`](https://github.com/imorland/html-head) (9 added, 5 changed, 100% complete)
 * [`ianm/syndication`](https://github.com/imorland/syndication) (2 added, 100% complete)
 
