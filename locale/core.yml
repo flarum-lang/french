@@ -612,6 +612,9 @@ core:
       title: '=> core.ref.users'
       total_users: 'Nombre total d''utilisateurs : {count}'
   api:
+    app_icon_too_small_message: 'L''icône de l''application doit mesurer au moins {size} pixels en largeur ou en hauteur pour rester nette sur les écrans d''accueil.'
+    image_set_by_code_message: 'Cette image est définie dans le code du forum, elle ne peut donc pas être modifiée ici.'
+    image_set_by_theme_message: 'Cette image est définie par l''extension {extension}, elle ne peut donc pas être modifiée ici.'
     invalid_filter_type:
       must_be_numeric_message: 'Le filtre {filter} doit être numérique.'
       must_not_be_array_message: 'Le filtre {filter} ne doit pas être un tableau.'
@@ -638,8 +641,10 @@ core:
     notification:
       default_title: Notification
       footer:
-        main_text: 'Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées sur votre compte sur [{forumTitle}]({forumUrl}).'
-        main_text_plain: 'Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées sur votre compte sur {forumTitle}.'
+        main_text: 'Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées pour votre compte sur [{forumTitle}]({forumUrl}).'
+        main_text_generic: 'Ce courriel a été envoyé à {email} car les notifications par courriel sont activées pour votre compte sur [{forumTitle}]({forumUrl}).'
+        main_text_generic_plain: 'Ce courriel a été envoyé à {email} car les notifications par courriel sont activées pour votre compte sur {forumTitle}.'
+        main_text_plain: 'Ce courriel a été envoyé à {email} car les notifications par courriel pour « {type} » sont activées pour votre compte sur {forumTitle}.'
         settings_text: 'Gérez vos paramètres de notification [ici]({settingsLink}).'
         settings_text_plain: 'Gérez vos paramètres de notification ici : {settingsLink}'
         unsubscribe_text: 'Si vous ne souhaitez plus recevoir ce type de notification, [désabonnez-vous ici]({unsubscribeLink}).'
@@ -1125,6 +1130,9 @@ core:
     extensions: Extensions
     generic_confirmation_message: 'Êtes-vous sûr de vouloir continuer ? Cette action est irréversible.'
     icon: Icône
+    icon_image: 'Image de l''icône'
+    icon_image_animated_webp_text: 'Les WebP animés nécessitent le pilote d''image Imagick.'
+    icon_image_text: 'Une image à afficher à la place de l''icône. L''icône est toujours utilisée lorsqu''une image ne peut pas être affichée. PNG, JPEG, GIF, WebP ou BMP ; les images animées conservent leur première image.'
     icon_text: 'Saisissez le nom de n''importe quelle classe d''icônes de <a>Font Awesome</a> <em>en incluant</em> le préfixe (p. ex. : <code>fas fa-flag</code> ou <code>fa-solid fa-flag</code>).'
     invalid_login_message: 'Vos identifiants de connexion sont incorrects.'
     latest: Activité
@@ -1204,7 +1212,15 @@ core:
       method_not_allowed: 'Cette page ne prend pas en charge cette méthode de requête.'
       not_authenticated: 'Vous n''avez pas l''autorisation d''accéder à cette page. Veuillez réessayer après vous être connecté.'
       not_found: 'La page que vous avez demandée est introuvable.'
+      not_found_actions_label: 'Où aller ensuite'
+      not_found_description: 'Nous n''avons pas trouvé cette page. Elle a peut-être été déplacée, ou vous devez peut-être vous connecter pour la consulter. Veuillez choisir l''une des options ci-dessous.'
+      not_found_discussions_link: 'Parcourir toutes les discussions'
+      not_found_home_link: 'Aller à la page d''accueil'
       not_found_return_link: 'Revenir à {forum}'
+      not_found_search_button: Rechercher
+      not_found_search_label: 'Rechercher dans le forum'
+      not_found_search_placeholder: 'Rechercher dans les discussions'
+      not_found_title: 'Page introuvable'
       permission_denied: 'Vous n''avez pas l''autorisation d''accéder à cette page.'
       unknown: 'Une erreur est survenue lors du chargement de la page.'
     index:
@@ -1225,6 +1241,9 @@ core:
       log_out_button: '=> core.ref.log_out'
       log_out_confirmation: 'Êtes-vous sûr de vouloir vous déconnecter de {forum} ?'
       title: '=> core.ref.log_out'
+    offline:
+      text: '{forum} est inaccessible. Veuillez vérifier votre connexion : la page se chargera à nouveau dès que la connexion sera rétablie.'
+      title: 'Aucune connexion'
     reset_password:
       confirm_password_label: 'Confirmer le nouveau mot de passe'
       new_password_label: 'Nouveau mot de passe'
@@ -1238,3 +1257,5 @@ core:
       return_to_forum: 'Revenir à {forumTitle}'
       success_message: 'Vous vous êtes désabonné avec succès des notifications "{type}" de {forumTitle}. Si vous souhaitez les recevoir à nouveau, veuillez [mettre à jour vos paramètres]({settingsLink}).'
       title: 'Confirmation de désabonnement'
+    unsubscribe_email_error:
+      title: 'Lien de désabonnement invalide'

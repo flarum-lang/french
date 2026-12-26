@@ -23,7 +23,11 @@ ianm-follow-users:
       follow_label: 'Suivre d''autres utilisateurs'
       view_followed_users_label: 'Afficher quels utilisateurs un membre suit'
     sections:
+      following:
+        description: 'Ce qui se passe lorsqu''une personne clique sur « Suivre ».'
+        label: Abonnements
       profiles:
+        description: 'Ce que les profils d''utilisateurs indiquent concernant les abonnements.'
         label: Profils
     settings:
       button-on-profile-label: 'Afficher le bouton « Suivre » directement sur l''en-tête du profil de l''utilisateur'
