@@ -948,6 +948,7 @@ core:
       toggle_dropdown_accessible_label: 'Afficher le menu déroulant'
     edit_user:
       activate_button: 'Activer l''utilisateur'
+      clear_email_bounce_label: 'Supprimer le signalement de rebond ou de plainte pour indésirable'
       email_heading: '=> core.ref.email'
       email_label: '=> core.ref.email'
       groups_heading: Groupes
