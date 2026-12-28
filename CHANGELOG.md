@@ -62,7 +62,7 @@ CHANGELOG
 * [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (5 changed, 100% complete)
 * [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (5 added, 100% complete)
 * [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (34 added, 13 changed, 100% complete)
-* [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) (3 added, 67% complete)
+* [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) (14 added, 1 changed, 100% complete)
 * [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (22 added, 2 changed, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 added, 1 changed, 100% complete)
 * [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (7 added, 100% complete)
