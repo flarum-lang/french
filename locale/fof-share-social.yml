@@ -4,6 +4,12 @@
 
 fof-share-social:
   admin:
+    sections:
+      button:
+        description: 'Ce qui se passe lorsqu''un utilisateur clique sur « Partager » dans une discussion.'
+        label: 'Bouton « Partager »'
+      link:
+        label: Lien
     settings:
       canonical-urls: 'Utiliser des URL canoniques pour le partage'
       default-option: 'Option de partage par défaut'
