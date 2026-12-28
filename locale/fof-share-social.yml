@@ -9,23 +9,36 @@ fof-share-social:
         description: 'Ce qui se passe lorsqu''un utilisateur clique sur « Partager » dans une discussion.'
         label: 'Bouton « Partager »'
       link:
+        description: 'L''adresse qui est partagée, et si les utilisateurs peuvent la copier.'
         label: Lien
+      networks:
+        description: 'Un espace où les utilisateurs peuvent partager des discussions. Des extensions peuvent ajouter des fonctionnalités supplémentaires.'
+        label: 'Réseaux activés'
     settings:
       canonical-urls: 'Utiliser des URL canoniques pour le partage'
       default-option: 'Option de partage par défaut'
-      default-option-help: "Le choix d'une option par défaut convertira la fenêtre en un bouton déroulant.\nSi l'option « Partage natif » est sélectionnée, elle ne sera affichée que si le navigateur la prend en charge, sinon la fenêtre d'origine sera rétablie.\n"
+      default-option-help: "Le choix d'une option par défaut convertira la fenêtre en un bouton déroulant. L'option doit également être activée dans l'onglet « Réseaux », sinon la fenêtre est utilisée.\nLa fonction « Partage natif » nécessite également un navigateur qui la prenne en charge ; et utilise la fenêtre dans tous les autres cas.\n"
       plain-copy: 'Afficher la copie de l''URL en clair'
+    tabs:
+      general: Général
+      networks: Réseaux
   forum:
     discussion:
       share_button: Partager
       share_dropdown_accessible_label: 'Afficher le menu déroulant du partage de la discussion'
     modal:
       copy_button: Copier
+      copy_error: 'Impossible de copier le lien. Sélectionnez-le et copiez-le manuellement.'
+      copy_success: 'Lien copié.'
       title: Partager
+      url_label: 'Lien vers cette discussion'
+    share_error: 'Échec du partage. Veuillez réessayer.'
   lib:
     networks:
+      bluesky: Bluesky
       facebook: Facebook
       linkedin: LinkedIn
+      mastodon: Mastodon
       my_mail: 'My World'
       native: 'Partage natif'
       odnoklassniki: Odnoklassniki
