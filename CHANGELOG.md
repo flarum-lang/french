@@ -2,6 +2,18 @@ CHANGELOG
 =========
 
 
+5.0.25 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+
+
+All changes: [5.0.24...5.0.25](https://github.com/flarum-lang/french/compare/5.0.24...5.0.25).
+
+
 5.0.24 (2026-12-28)
 -------------------
 
