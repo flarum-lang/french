@@ -10,7 +10,7 @@ fof-oauth:
     settings:
       advanced:
         heading: Avancé
-        log-oauth-errors-help: 'Si cette option est activée, les erreurs d''OAuth seront enregistrées dans le journal de Flarum. Cela peut aider à déboguer les problèmes d''OAuth mais peut aussi contenir des informations sensibles.'
+        log-oauth-errors-help: 'Les erreurs OAuth inattendues sont toujours enregistrées dans le journal de Flarum. Si cette option est activée, les erreurs attendues le sont également, comme une tentative de connexion expirée ou un compte déjà lié.'
         log-oauth-errors-label: 'Journaliser les erreurs d''OAuth'
       disable_avatars_help: "Par défaut, les membres qui s'inscrivent via un fournisseur reçoivent l'avatar de ce dernier, tout comme les membres qui n'ont pas d'avatar lorsqu'ils associent un fournisseur à leur compte. Si cette option est activée, les avatars des fournisseurs ne sont jamais utilisés. Les avatars dont disposent déjà les membres ne sont pas modifiés.\n"
       disable_avatars_label: 'Désactiver les avatars du fournisseur'
@@ -80,8 +80,11 @@ fof-oauth:
       already_linked: 'Ce compte est déjà associé à un autre utilisateur.'
       back_button: Retour
       bad_verification_code: 'Jeton de vérification invalide ou expiré. Veuillez réessayer.'
+      invalid_email: 'Le fournisseur n''a pas partagé d''adresse courriel. Veuillez vérifier que votre compte dispose bien d''une adresse courriel validée, puis réessayez.'
       invalid_state: 'État invalide. Veuillez réessayer.'
       provider_misconfigured: 'Cette méthode de connexion n''est pas configurée correctement. Veuillez contacter les administrateurs du forum.'
+      provider_unavailable: 'Impossible d''accéder au fournisseur d''authentification. Veuillez réessayer plus tard.'
+      unknown: 'Une erreur s''est produite lors de la connexion avec ce fournisseur. Veuillez revenir en arrière et réessayer.'
     log_in:
       admin_log_in_link: 'Se connecter en tant qu''administrateur'
       unverified_email_in_use: '{provider} n''a pas confirmé cette adresse de courriel ; nous ne pouvons donc pas l''utiliser pour vous connecter. Si vous possédez déjà un compte, connectez-vous ci-dessous, puis associez {provider} depuis les paramètres de votre compte.'

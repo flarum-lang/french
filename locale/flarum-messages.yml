@@ -73,7 +73,7 @@ flarum-messages:
       more_recipients_text: '{count, plural, one {# autre} other {# autres}}'
       recipients_skipped_text: '{count, plural, one {Ce destinataire n''a pas pu être ajouté} other {Ces destinataires n''ont pas pu être ajoutés}} : {recipients}'
     composer:
-      discard_confirmation: 'Vous n''avez pas envoyé votre message. Êtes-vous sûr de vouloir l''abandonner ?'
+      discard_confirmation: 'Abandonner votre message non envoyé ?'
       placeholder: 'Rédigez un message...'
       recipients: Destinataires
       submit_button: 'Envoyer le message'
@@ -105,9 +105,12 @@ flarum-messages:
         created_at: 'Date de création'
         recipients: Participants
         remove_button: 'Retirer {name}'
-        remove_confirmation: 'Retirer {name} de cette conversation ? Ils ne pourront plus la consulter ni être informés des nouveaux messages, à moins qu’ils ne soient ajoutés à nouveau. Ce qu''ils ont écrit resteront toutefois visibles.'
+        remove_confirmation: 'Ils ne pourront plus la consulter ni être informés des nouveaux messages, à moins qu’ils ne soient ajoutés à nouveau. Ce qu''ils ont écrit resteront toutefois visibles.'
+        remove_confirmation_title: 'Supprimer {name} de cette conversation ?'
         title: 'Détails de la conversation'
-      leave_confirmation: 'Quitter cette conversation ? Vous ne la verrez plus et ne serez plus informé(e) des nouveaux messages qui y sont publiés. Ce que vous avez écrit reste visible pour les autres.'
+      leave_confirm_button: Quitter
+      leave_confirmation: 'Vous ne la verrez plus et ne serez plus informé(e) des nouveaux messages qui y sont publiés. Ce que vous avez écrit reste visible pour les autres.'
+      leave_confirmation_title: 'Quitter cette conversation ?'
       members_button: '{count, plural, one {# membre} other {# membres}}'
     header:
       dropdown_tooltip: Messages
@@ -117,6 +120,7 @@ flarum-messages:
       latest_button: Activité
       newest_button: Nouveauté
       oldest_button: Ancienneté
+      toggle_dropdown_accessible_label: 'Modifier l''ordre de tri de la liste des conversations'
     message:
       deleted_text: 'Ce message a été supprimé.'
       edited_text: '=> core.forum.post.edited_text'
@@ -128,9 +132,11 @@ flarum-messages:
         sent_tooltip: Envoyé
     message_controls:
       delete_button: '=> core.ref.delete'
-      delete_confirmation: 'Êtes-vous sûr de vouloir supprimer ce message ? Il peut être restauré.'
+      delete_confirmation: 'Il peut être restauré.'
+      delete_confirmation_title: 'Supprimer ce message ?'
       delete_forever_button: '=> core.ref.delete_forever'
-      delete_forever_confirmation: 'Êtes-vous sûr de vouloir supprimer définitivement ce message ? Cette action est irréversible.'
+      delete_forever_confirmation: 'Cette action est irréversible.'
+      delete_forever_confirmation_title: 'Supprimer ce message définitivement ?'
       edit_button: '=> core.ref.edit'
       report_button: Signaler
       restore_button: '=> core.ref.restore'

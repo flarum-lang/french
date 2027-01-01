@@ -19,6 +19,13 @@ flarum-audit:
         username_request_approved: 'A approuvé la demande de modification du nom d''utilisateur de {username} de {old_username} en {new_username}'
         username_request_rejected: 'A refusé la demande de modification du nom d''utilisateur de {username}'
         username_requested: 'A demandé un nouveau nom d''utilisateur {new_username} pour l''utilisateur {username}'
+flarum-gdpr:
+  lib:
+    data:
+      usernamerequests:
+        anonymize_description: 'Vos demandes de modification de nom d''utilisateur et de pseudonyme sont supprimées, y compris celles qui avaient déjà été approuvées.'
+        delete_description: '=> flarum-gdpr.lib.data.usernamerequests.anonymize_description'
+        export_description: 'Vos demandes de modification de nom d''utilisateur et de pseudonyme, avec la décision et son motif.'
 fof-username-request:
   admin:
     permissions:
@@ -27,6 +34,9 @@ fof-username-request:
       request_nickname: 'Demander une modification de pseudonyme'
       request_username: 'Demander une modification de nom d''utilisateur'
       view_history: 'Afficher l''historique des noms'
+  api:
+    account_anonymized: 'Ce compte a été anonymisé, son nom ne peut donc pas être modifié.'
+    nicknames_disabled: 'Les pseudonymes sont désactivés sur ce forum.'
   email:
     body:
       approved: "Votre demande de modification du nom d'utilisateur en « {new_username} » a été approuvée par {actor_display_name}.\n\nVous pouvez dès à présent vous connecter avec votre nouveau nom d'utilisateur : {login_url}\n"
@@ -69,6 +79,7 @@ fof-username-request:
       group_label: Demandes
       nickname_exerpt: 'Pseudonyme demandé : {requestedName}'
       nickname_item_text: '{name} a demandé une modification de pseudonyme'
+      outdated_message: 'Cette demande a été modifiée, retirée ou a déjà fait l''objet d''une décision ; votre choix n''a donc pas été enregistré. La liste a été mise à jour.'
       title: '=> fof-username-request.ref.name_change_requests'
       tooltip: '=> fof-username-request.ref.name_change_requests'
       username_exerpt: 'Nom d''utilisateur demandé : {requestedName}'

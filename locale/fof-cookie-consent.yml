@@ -4,6 +4,18 @@
 
 fof-cookie-consent:
   admin:
+    sections:
+      banner:
+        description: "S'affiche jusqu'à ce qu'un visiteur réponde. Son libellé se trouve dans les fichiers de langue\nde cette extension, il peut donc être traduit. Remplacez-le avec FoF Linguist\nou un pack de langue.\n"
+        label: Bannière
+      colors:
+        label: Couleurs
+      preferences:
+        description: 'La fenêtre de dialogue où les visiteurs voient quels cookies sont utilisés et peuvent modifier leur choix.'
+        label: Préférences
+      undeclared:
+        description: 'Cookies provenant d''extensions qui n''ont pas adopté le prolongateur de consentement aux cookies.'
+        label: 'Cookies non déclarés'
     settings:
       allowedCookies: 'Ne jamais supprimer ces cookies'
       allowedCookies_help: "Un nom par ligne. Encadrez-le par des barres obliques pour définir un motif, p. ex. /^app_/.\nLes cookies créés par Flarum sont toujours conservés.\n"

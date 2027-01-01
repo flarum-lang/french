@@ -151,6 +151,7 @@ flarum-audit:
         nickname_requested: 'A demandé un nouveau pseudonyme {new_nickname} pour l''utilisateur {username}'
         password_change_requested: 'A demandé la modification du mot de passe de {username}'
         password_changed: 'A modifié le mot de passe de {username}'
+        password_confirmation_failed: 'A échoué à confirmer le mot de passe de {username}'
         password_reset_attempted: 'A demandé la réinitialisation du mot de passe pour {username}'
         password_reset_attempted_unmatched: 'A demandé une réinitialisation du mot de passe pour {email} (aucun compte correspondant)'
         provider_connected: 'A connecté le fournisseur {provider} au compte de {username}'

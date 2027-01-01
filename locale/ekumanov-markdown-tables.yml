@@ -8,6 +8,7 @@ ekumanov-markdown-tables:
       table_menu:
         column: Colonne
         delete_table: 'Supprimer un tableau'
+        edit_as_markdown: 'Modifier en Markdown'
         insert_column_after: 'Insérer une colonne après'
         insert_column_before: 'Insérer une colonne avant'
         insert_row_after: 'Insérer une ligne après'
@@ -18,5 +19,6 @@ ekumanov-markdown-tables:
         remove_column: 'Supprimer une colonne'
         remove_row: 'Supprimer une ligne'
         row: Ligne
+        show_as_table: 'Afficher sous forme de tableau'
         toggle_header_row: 'Afficher la ligne d''en-tête'
       table_tooltip: 'Insérer un tableau'

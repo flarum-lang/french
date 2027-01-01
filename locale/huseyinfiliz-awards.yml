@@ -80,6 +80,8 @@ huseyinfiliz-awards:
       votes_per_category: 'Votes par catégorie'
       votes_per_category_help: '0 pour illimité, 1 pour un seul vote (modifiable), >1 pour plusieurs votes.'
     suggestions:
+      all_awards: 'Toutes les récompenses'
+      all_categories: 'Toutes les catégories'
       approve: Approuver
       approve_confirm: 'Créer un nouveau nominé ? L''utilisateur votera automatiquement pour lui.'
       category: Catégorie

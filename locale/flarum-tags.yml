@@ -25,7 +25,9 @@ flarum-tags:
       default_sort_text: 'Comment les discussions de cette étiquette sont-elles classées lorsqu''un utilisateur arrive sans avoir choisi lui-même un critère de tri.'
       default_sort_unavailable: '{sort} (n''est plus disponible)'
       delete_tag_button: 'Supprimer l''étiquette'
-      delete_tag_confirmation: 'Êtes-vous sûr de vouloir supprimer cette étiquette ? Les discussions publiées sous cette étiquette ne seront pas supprimées.'
+      delete_tag_confirm_button: '=> core.ref.delete'
+      delete_tag_confirmation: 'Les discussions publiées sous cette étiquette ne seront pas supprimées.'
+      delete_tag_confirmation_title: 'Supprimer cette étiquette ?'
       description_label: Description
       hide_label: 'Masquer de la liste de toutes les discussions'
       icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
@@ -73,6 +75,9 @@ flarum-tags:
   api:
     cannot_change_is_primary_message: 'Pour définir une étiquette comme principale ou secondaire, il suffit de modifier l''ordre des étiquettes.'
     parent_must_be_primary_message: 'Le parent doit être une étiquette principale qui n''est pas elle-même un enfant.'
+    parent_tag_required_message: 'L''étiquette « {tag} » ne peut être utilisée qu''avec son étiquette parente, « {parent} ».'
+    tag_not_removable_message: 'L''étiquette « {tag} » ne peut pas être supprimée de cette discussion.'
+    tag_unavailable_message: 'L''étiquette « {tag} » ne peut pas être utilisée pour cette discussion.'
   forum:
     all_tags:
       meta_description_text: 'Toutes les étiquettes'

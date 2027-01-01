@@ -12,9 +12,11 @@ flectar-turnstile:
       signup: '=> core.forum.sign_up.title'
       site_key: 'Clé du site'
   forum:
+    challenge_failed_error: 'Cloudflare n''a pas pu vérifier votre navigateur. Veuillez désactiver tout VPN, bloqueur de publicités ou extension de navigateur, puis actualiser la page, ou essayer un autre navigateur.'
     error: 'Une erreur s''est produite lors de la vérification de votre identité humaine. Veuillez réessayer.'
     not_loaded_error: 'Échec du chargement de Cloudflare Turnstile. Veuillez actualiser la page et vérifier votre bloqueur de publicités.'
     slow_error: 'Le défi de Turnstile prend plus de temps que prévu. Veuillez réessayer dans quelques instants.'
+    unsupported_error: 'Cloudflare Turnstile ne prend pas en charge ce navigateur. Veuillez le mettre à jour ou en utiliser un autre.'
     validation_error: 'Veuillez relever le défi de Turnstile.'
     verifying: 'Vérification que vous êtes bien un être humain...'
 validation:

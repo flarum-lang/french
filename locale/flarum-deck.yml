@@ -87,7 +87,8 @@ flarum-deck:
       navigator_label: Colonnes
       options_label: 'Options de deck'
       reset_button: 'Réinitialiser les colonnes'
-      reset_confirmation: 'Voulez-vous remplacer vos colonnes par celles de la configuration par défaut ? Cette action est irréversible.'
+      reset_confirmation: 'Les colonnes seront remplacées par celles de la configuration par défaut. Cette action est irréversible.'
+      reset_confirmation_title: 'Réinitialiser vos colonnes ?'
       resize_rows_label: 'Redimensionner les lignes'
       scroll_left_label: 'Défiler à gauche'
       scroll_right_label: 'Défiler à droite'

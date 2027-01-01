@@ -98,6 +98,9 @@ flarum-gdpr:
     export_available:
       body: "Vous avez demandé l'exportation des données du compte de {username}. Cette exportation a été générée avec succès et est désormais disponible :\n\n{url}\n\nCette exportation restera disponible jusqu'au {destroys_at}.\n"
       subject: 'Exportation de données disponible'
+    exported_by_other:
+      body: "Un modérateur ou un administrateur de {forum} a exporté une copie des données contenues dans votre compte, {username}.\n\nSi vous en avez fait la demande, vous n'avez rien à faire. Si vous ne vous y attendiez pas, veuillez contacter les administrateurs du forum.\n"
+      subject: 'Vos données ont été exportées'
   forum:
     badges:
       anonymized_user: 'Utilisateur anonymisé'
@@ -120,7 +123,8 @@ flarum-gdpr:
       anonymization_button: 'Anonymiser l''utilisateur'
       auto_processing_failed: 'Le traitement automatique a échoué après plusieurs tentatives et nécessite une intervention manuelle.'
       comments_label: 'Commentaires (facultatif)'
-      confirm: 'Êtes-vous sûr de vouloir effacer le compte de {name} en mode {mode} ?'
+      confirm: 'Le compte sera supprimé en mode {mode}. Cette action est irréversible.'
+      confirm_title: 'Supprimer le compte de {name} ?'
       confirmed_at: 'Confirmé : {date}'
       deletion_button: 'Supprimer l''utilisateur'
       eligible_at: 'Éligible au traitement automatique : {date}'
@@ -141,6 +145,7 @@ flarum-gdpr:
         user_confirmed: "Vous avez confirmé votre demande d'effacement du compte. Une action sera entreprise dans les 30 jours comme l'exige le RGPD.\n"
       text: 'Une fois la demande reçue et confirmée, un administrateur l''examinera dans les 30 jours comme l''exige le RGPD.'
       title: 'Demander l''effacement du compte'
+      too_many_requests_message: '=> core.ref.too_many_attempts_message'
     settings:
       data:
         heading: 'Données personnelles'
@@ -148,6 +153,7 @@ flarum-gdpr:
       export_data_help: 'En demandant l''exportation des données, vous obtiendrez une copie téléchargeable de toutes les informations associées à votre compte. Cela comprend les messages, les commentaires et les informations de votre profil.'
       request_erasure_button: 'Effacer le compte'
       request_erasure_help: 'Demander l''effacement supprimera définitivement votre compte et toutes les données qui y sont associées. Cette action est irréversible. Avant de procéder, assurez-vous d''avoir sauvegardé tout contenu que vous souhaitez conserver.'
+      view_erasure_request_button: 'Afficher la demande de suppression'
   lib:
     data:
       avatar:
@@ -160,6 +166,12 @@ flarum-gdpr:
         anonymize_description: 'Supprime l''adresse courriel de l''historique des courriels non distribués de l''utilisateur, tout en conservant des enregistrements anonymes à des fins statistiques.'
         delete_description: 'Supprime l''historique des courriels non distribués de l''utilisateur.'
         export_description: 'Exporte l''historique des courriels non distribués et des signalements de spam de l''utilisateur.'
+      erasurerequests:
+        delete_description: 'Conserve la demande de suppression de l''utilisateur dans les archives, avec tout commentaire éventuel du modérateur. L''adresse IP depuis laquelle elle a été confirmée est effacée 90 jours après la confirmation, et le motif 90 jours après la suppression.'
+        export_description: 'Exporte la demande de suppression de l''utilisateur, s''il en a formulé une, et toute personne qui en fait la demande peut la consulter. Les données se limitent au statut, au motif, aux dates et à l''adresse IP depuis laquelle elle a été confirmée.'
+      exports:
+        delete_description: 'Supprime l''adresse IP et le navigateur des exportations que l''utilisateur a téléchargées.'
+        export_description: 'Exporte un historique des exportations demandées par l''utilisateur. Les données sont limitées aux dates, ainsi qu''à l''adresse IP et au navigateur utilisés pour le téléchargement.'
       forum:
         export_description: 'Exporte le titre du forum, l''URL, le nom d''utilisateur, l''adresse de courriel et la date du jour.'
       no_action: 'Aucune action n''a été entreprise.'
