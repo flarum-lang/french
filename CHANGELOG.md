@@ -21,7 +21,7 @@ CHANGELOG
 * [`flarum/realtime`](https://github.com/flarum/realtime) (1 changed, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (5 added, 1 changed, 100% complete)
 * [`flectar/flarum-turnstile`](https://github.com/flectar/flarum-ext-turnstile) (2 added, 100% complete)
-* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (12 added, 3 changed, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (12 added, 3 changed, 95% complete)
 * [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (3 added, 1 changed, 100% complete)
 * [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (6 added, 100% complete)
 * [`huseyinfiliz/awards`](https://github.com/huseyinfiliz/awards) (2 added, 100% complete)
