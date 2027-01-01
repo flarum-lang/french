@@ -13,11 +13,22 @@ huseyinfiliz-discussion-ban:
     permissions:
       ban_users_label: 'Exclure des utilisateurs des discussions'
     settings:
-      hide_discussions_from_banned: 'Masquer complètement les discussions aux utilisateurs bannis (comportement 404)'
-      send_notifications: 'Envoyer des notifications lorsqu''un utilisateur est exclu ou réintégré dans une discussion'
-      show_in_discussion_controls: 'Afficher « Exclure de la discussion » dans les commandes de discussion'
-      show_in_discussion_sidebar: 'Afficher le bouton « Exclusion » dans la barre latérale de discussion'
-      show_in_post_controls: 'Afficher « Exclure de la discussion » dans les commandes de publication'
+      behavior_section_description: 'Configurer la visibilité, le traitement par défaut des messages et les alertes lorsque des utilisateurs sont exclus ou réintégrés.'
+      behavior_section_title: 'Paramètres d''exclusion et notifications'
+      controls_section_description: 'Choisissez où apparaissent les actions d''exclusion pour les modérateurs autorisés.'
+      controls_section_title: 'Contrôles de modération'
+      hide_discussions_from_banned: 'Masquer les discussions aux utilisateurs exclus'
+      hide_discussions_from_banned_help: 'Masquer complètement les discussions aux utilisateurs exclus (comportement 404) au lieu de les laisser en lecture seule.'
+      hide_posts_on_ban: 'Masquer les messages précédents par défaut'
+      send_notifications: 'Envoyer des notifications d''exclusion et de réintégration'
+      show_in_discussion_controls: 'Afficher dans les commandes de discussion'
+      show_in_discussion_controls_help: 'Ajouter « Exclure de la discussion » au menu de modération des discussions.'
+      show_in_discussion_sidebar: 'Afficher dans la barre latérale de discussion'
+      show_in_discussion_sidebar_help: 'Afficher un bouton « Exclure » avec le nombre d''exclusions actives dans la barre latérale des discussions.'
+      show_in_post_controls: 'Afficher dans les commandes du message'
+      show_in_post_controls_help: 'Ajouter des actions rapides d''exclusion et de réintégration aux menus de modération des messages individuels.'
+      tabs:
+        general: Général
   forum:
     discussion_controls:
       ban_button: Exclusion
@@ -28,7 +39,7 @@ huseyinfiliz-discussion-ban:
       ban_success: 'L''utilisateur a été exclu de cette discussion.'
       banned_by: 'Exclu par {username}'
       change_user: Modifier
-      confirm_unban: 'Êtes-vous sûr de vouloir réintégrer cet utilisateur ? Ses messages masqués seront restaurés.'
+      confirm_unban: 'Êtes-vous sûr de vouloir réintégrer cet utilisateur ? Tous les messages masqués en raison de cette exclusion seront restaurés.'
       no_bans: 'Aucun utilisateur n''est actuellement exclu de cette discussion.'
       reason_help: 'Ce motif sera visible par les modérateurs dans la liste des utilisateurs exclus.'
       reason_label: 'Motif (facultatif)'
