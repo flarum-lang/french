@@ -9,6 +9,7 @@ fof-cookie-consent:
         description: "S'affiche jusqu'à ce qu'un visiteur réponde. Son libellé se trouve dans les fichiers de langue\nde cette extension, il peut donc être traduit. Remplacez-le avec FoF Linguist\nou un pack de langue.\n"
         label: Bannière
       colors:
+        description: "La bannière et la fenêtre de dialogue des préférences s'adaptent au thème de votre forum, y compris\nen mode sombre. Définissez une couleur uniquement pour la remplacer ; laissez vide pour qu'elle soit héritée. Une fois définie, la couleur reste\nla même en mode clair et en mode sombre, veillez donc à définir à la fois une couleur d’arrière-plan et une couleur de texte. \nSi vous ne définissez qu'une couleur d'arrière-plan, le texte sera affiché en noir ou en blanc afin de\nrester lisible.\n"
         label: Couleurs
       preferences:
         description: 'La fenêtre de dialogue où les visiteurs voient quels cookies sont utilisés et peuvent modifier leur choix.'
@@ -23,12 +24,16 @@ fof-cookie-consent:
       backgroundColor: Arrière-plan
       buttonBackgroundColor: Arrière-plan
       buttonTextColor: Texte
+      button_background: 'Arrière-plan du bouton'
+      button_text: 'Texte du bouton'
       catchall_title: 'Cookies non déclarés'
       colors_help: "La bannière s'adapte au thème de votre forum, y compris en mode sombre. Définissez une couleur\nuniquement pour la remplacer ; laissez le champ vide pour hériter de la couleur par défaut. La couleur que vous définissez reste\nla même en mode clair et en mode sombre ; veillez donc à définir à la fois une couleur d'arrière-plan et une couleur de texte.\nSi vous ne définissez qu'une couleur d'arrière-plan, le texte sera affiché en noir ou en blanc afin de\nrester lisible.\n"
       configuration_button_title: 'Lien « En savoir plus »'
       configuration_title: 'Options de configuration'
       equalWeightButtons: 'Accorder le même poids aux deux boutons'
       equalWeightButtons_help: 'Recommandé. Le fait de présenter les boutons « Accepter » et « Refuser » de manière identique évite d''inciter les visiteurs à accepter.'
+      footerLink: 'Afficher un lien dans le pied de page'
+      footerLink_help: 'Permet aux visiteurs de rouvrir leurs préférences en matière de cookies depuis n''importe quelle page. Laissez cette option désactivée si votre thème ou une autre extension ajoute déjà un lien.'
       layout: 'Mise en page'
       layout_help: 'Contrôle la forme de la bannière de consentement.'
       layouts:
@@ -39,8 +44,8 @@ fof-cookie-consent:
         box_wide: 'Boîte (large)'
         cloud: Nuage
         cloud_inline: 'Nuage (ligne)'
-      learnMoreLinkUrl: Lien
-      learnMoreLinkUrl_help: 'Laissez ce champ vide pour masquer le lien.'
+      learnMoreLinkUrl: 'Lien « En savoir plus »'
+      learnMoreLinkUrl_help: 'L''adresse de votre politique de confidentialité, par exemple. Laissez vide pour masquer le lien.'
       position: Position
       positions:
         bottom_center: 'En bas au centre'
@@ -53,7 +58,7 @@ fof-cookie-consent:
         top_left: 'En haut à gauche'
         top_right: 'En haut à droite'
       sweepUndeclared: 'Supprimer les cookies qu''aucune extension n''a déclarés'
-      sweepUndeclared_help: "Lorsqu'un visiteur décline, les cookies qu'aucune extension n'a déclarés\nvia l'extension de consentement aux cookies sont également supprimés. Cela intercepte les traceurs provenant\nd'extensions qui ne l'ont pas adoptée — mais cela supprimera également les cookies dont\nune extension a réellement besoin, ce qui pourrait la rendre inutilisable. Utilisez la liste d'autorisation ci-dessous\npour les préserver.\n"
+      sweepUndeclared_help: "Lorsqu'un visiteur décline, il efface également les cookies qu'aucune extension n'a déclarés. \nCela permet de bloquer les traceurs, mais effacera également les cookies dont une extension a réellement\nbesoin, ce qui pourrait entraîner son dysfonctionnement. Utilisez la liste blanche ci-dessous pour les préserver.\n"
       textColor: Texte
       text_help: "Le texte affiché aux visiteurs se trouve dans les fichiers de langue de cette extension ; il peut donc\nêtre traduit. Vous pouvez le remplacer à l'aide de FoF Linguist ou d'un pack de langue.\n"
       theme_dismiss_title: 'Couleurs des boutons'
