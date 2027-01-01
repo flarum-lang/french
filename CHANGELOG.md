@@ -2,6 +2,36 @@ CHANGELOG
 =========
 
 
+5.0.25 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ekumanov/flarum-ext-markdown-tables`](https://github.com/ekumanov/flarum-ext-markdown-tables) (2 added, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 100% complete)
+* [`flarum/deck`](https://github.com/flarum/deck) (1 added, 1 changed, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (9 added, 1 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (6 added, 5 changed, 100% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (1 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (5 added, 1 changed, 100% complete)
+* [`flectar/flarum-turnstile`](https://github.com/flectar/flarum-ext-turnstile) (2 added, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (12 added, 3 changed, 95% complete)
+* [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (3 added, 1 changed, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (6 added, 100% complete)
+* [`huseyinfiliz/awards`](https://github.com/huseyinfiliz/awards) (2 added, 100% complete)
+* [`huseyinfiliz/bump`](https://github.com/huseyinfiliz/bump) (1 added, 100% complete)
+* [`huseyinfiliz/discussion-ban`](https://github.com/huseyinfiliz/discussion-ban) (15 added, 6 changed, 100% complete)
+
+
+All changes: [5.0.24...5.0.25](https://github.com/flarum-lang/french/compare/5.0.24...5.0.25).
+
+
 5.0.24 (2026-12-28)
 -------------------
 
